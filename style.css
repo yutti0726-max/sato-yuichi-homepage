@@ -1827,6 +1827,17 @@ html[lang="zh-Hant"] body {
   font-size: 0.9rem;
 }
 
+/* LINEスタンプのページの年末年始スタンプの見出し(#newyear)。トップなどから飛んだとき、固定のヘッダーに隠れないようにする(.apps-hub-heading と同じ値) */
+#newyear {
+  scroll-margin-top: 90px;
+}
+
+@media (max-width: 719px) {
+  #newyear {
+    scroll-margin-top: 190px;
+  }
+}
+
 /* メニューが7項目(LINEスタンプを追加)になったため、タブレット〜小さめのパソコンの幅では詰めて1行に収める */
 @media (min-width: 720px) and (max-width: 1099px) {
   .site-header nav {
