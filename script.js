@@ -167,6 +167,12 @@ document.addEventListener('DOMContentLoaded', () => {
     '9032113': '2027 Kichijitsu Techo'
   };
 
+  /* LINE スタンプ(LINE STORE。store.line.me/stickershop/product/<番号>/<言語>) */
+  const LINE_STICKER_NAMES = {
+    '37485840': 'Sai & Jino Everyday Stickers (static)',
+    '37652018': 'Sai & Jino Kind Reactions (animated)'
+  };
+
   const isCustomFacesPage = () => /^\/(en\/|zh\/)?garmin\/custom\//.test(location.pathname);
 
   /* 返す値は、送るイベントの配列(なければ null)。 */
@@ -239,6 +245,11 @@ document.addEventListener('DOMContentLoaded', () => {
     if (host.endsWith('apps.garmin.com')) {
       const id = (path.match(/\/apps\/([0-9a-f-]{36})/) || [])[1] || '';
       return { event: 'garmin_click', params: { app_id: id, app_name: GARMIN_NAMES[id] || id } };
+    }
+    /* LINE スタンプ */
+    if (host === 'store.line.me' || host === 'line.me') {
+      const id = (path.match(/\/stickershop\/product\/([0-9]+)/) || [])[1] || '';
+      return { event: 'line_click', params: { sticker_id: id, sticker_name: LINE_STICKER_NAMES[id] || id } };
     }
     /* BOOTH(デジタル商品。吉日デジタル手帳など) */
     if (host === 'booth.pm' || host.endsWith('.booth.pm')) {
