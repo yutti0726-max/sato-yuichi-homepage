@@ -1933,3 +1933,19 @@ html[lang="zh-Hant"] body {
     scroll-margin-top: 190px;
   }
 }
+
+/* 価格表ソフトの募集ページ(/pricelist/) */
+.pricelist-format {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: 8px;
+  padding: 16px;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+.contact-btn[data-form-url="TODO"] {
+  opacity: 0.6;
+  cursor: default;
+  pointer-events: none;
+}
