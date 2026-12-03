@@ -14,8 +14,8 @@
   gtag('config', 'G-KVFRTBGBBQ');
 </script>
 
-<title>まもりノート｜メモ・手書き・パスワードの保管庫をまとめたノートアプリ</title>
-<meta name="description" content="メモ・チェックリスト・写真・手書きを入れ子のフォルダで整理できるノートアプリ。Pro ではパスワードの保管庫・鍵つきフォルダ・Google Drive と iCloud の同期も。開発者のサーバーはなく、広告もありません。Android 版・Windows 版を公開中。">
+<title>まもりノート｜メモ・手書き・パスワード保管庫と、家族への引き継ぎができるノートアプリ</title>
+<meta name="description" content="家族に伝えておきたいメモや ID・パスワードを選んで、紙の引き継ぎシートや、合言葉で守った引き継ぎファイルにできるノートアプリ(作るのは Pro)。メモ・手書き・保管庫・Google Drive と iCloud の同期も。開発者のサーバーはなく、広告もありません。Android 版・Windows 版を公開中。">
 <link rel="canonical" href="https://yuichi-sato.com/apps/mamori-note/">
 <link rel="stylesheet" href="../../style.css">
 <link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/apps/mamori-note/">
@@ -24,16 +24,16 @@
 <link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/apps/mamori-note/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yuichi-sato.com/apps/mamori-note/">
-<meta property="og:title" content="まもりノート｜メモ・手書き・パスワードの保管庫をまとめたノートアプリ">
-<meta property="og:description" content="メモ・チェックリスト・写真・手書きを入れ子のフォルダで整理できるノートアプリ。Pro ではパスワードの保管庫・鍵つきフォルダ・Google Drive と iCloud の同期も。開発者のサーバーはなく、広告もありません。Android 版・Windows 版を公開中。">
+<meta property="og:title" content="まもりノート｜メモ・手書き・パスワード保管庫と、家族への引き継ぎができるノートアプリ">
+<meta property="og:description" content="家族に伝えておきたいメモや ID・パスワードを選んで、紙の引き継ぎシートや、合言葉で守った引き継ぎファイルにできるノートアプリ(作るのは Pro)。メモ・手書き・保管庫・Google Drive と iCloud の同期も。開発者のサーバーはなく、広告もありません。Android 版・Windows 版を公開中。">
 <meta property="og:site_name" content="佐藤雄一 公式サイト">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image" content="https://yuichi-sato.com/assets/img/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="まもりノート｜メモ・手書き・パスワードの保管庫をまとめたノートアプリ">
-<meta name="twitter:description" content="メモ・チェックリスト・写真・手書きを入れ子のフォルダで整理できるノートアプリ。Pro ではパスワードの保管庫・鍵つきフォルダ・Google Drive と iCloud の同期も。開発者のサーバーはなく、広告もありません。Android 版・Windows 版を公開中。">
+<meta name="twitter:title" content="まもりノート｜メモ・手書き・パスワード保管庫と、家族への引き継ぎができるノートアプリ">
+<meta name="twitter:description" content="家族に伝えておきたいメモや ID・パスワードを選んで、紙の引き継ぎシートや、合言葉で守った引き継ぎファイルにできるノートアプリ(作るのは Pro)。メモ・手書き・保管庫・Google Drive と iCloud の同期も。開発者のサーバーはなく、広告もありません。Android 版・Windows 版を公開中。">
 <meta name="twitter:image" content="https://yuichi-sato.com/assets/img/og-image.png">
 
 <script type="application/ld+json">
@@ -132,10 +132,18 @@
     },
     {
       "@type": "Question",
+      "name": "家族には何が渡りますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "選んだメモと保管庫の項目を、紙の引き継ぎシートか、合言葉で暗号化した引き継ぎファイル(.mamori)で渡せます。紙のシートだけなら、家族はアプリが要りません。ファイルは、家族がまもりノートで開きます(いま受け取れるのは Android 版と Windows 版)。作るのは Pro で、見る・印刷するのは無料です。"
+      }
+    },
+    {
+      "@type": "Question",
       "name": "1台で買った Pro を、ほかの端末でも使えますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "同じ回復キーでつなぎ、同じ同期先(Google Drive か iCloud)で同期している端末どうしなら、どれか1台で購入した Pro をほかの端末でも使えます。"
+        "text": "同じ回復キーでつなぎ、同じ同期先(Google Drive か iCloud)で同期している端末どうしなら、どれか1台で購入した Pro をほかの端末でも使えます。ただし、iPhone・iPad 版(準備中)では、ほかのストアで買った Pro は受け付けません。Android と Windows の間は、Google Drive の同期で使えます。"
       }
     }
   ]
@@ -180,9 +188,9 @@
     <div class="article-header">
       <p class="breadcrumb"><a href="/">ホーム</a> ＞ <a href="/apps/">アプリ</a> ＞ まもりノート</p>
       <span class="article-tag">メモ・アプリ</span>
-      <h1>まもりノート｜メモ・手書き・パスワードの保管庫をまとめたノートアプリ</h1>
-      <p class="article-meta">更新日：2026年11月16日</p>
-      <p class="article-lead">まもりノートは、メモ・チェックリスト・写真・手書きを、入れ子のフォルダで整理できるノートアプリです。Pro では、ID・パスワードの保管庫、フォルダごとに鍵をかけられる鍵つきフォルダ、あなた自身の Google Drive・iCloud を使った同期とバックアップ、もしもの時に家族へ渡すメモを選ぶ引き継ぎも使えます。広告はありません。</p>
+      <h1>まもりノート｜メモ・手書き・パスワード保管庫と、家族への引き継ぎができるノートアプリ</h1>
+      <p class="article-meta">更新日：2026年12月3日</p>
+      <p class="article-lead">まもりノートは、家族に伝えておきたいメモや ID・パスワードを選んで、もしもの時に渡せる紙の引き継ぎシートや、合言葉で守った引き継ぎファイル(.mamori)にまとめられるノートアプリです(作るのは Pro)。ふだんは、メモ・チェックリスト・写真・手書きを、入れ子のフォルダで整理できるノートアプリです。Pro では、ID・パスワードの保管庫、フォルダごとに鍵をかけられる鍵つきフォルダ、あなた自身の Google Drive・iCloud を使った同期とバックアップ、もしもの時に家族へ渡すメモを選ぶ引き継ぎも使えます。広告はありません。</p>
       <p><strong>結論から言うと、開発者はサーバーを持たず、データはあなたの端末と、あなた自身の Google Drive・iCloud にだけ置くノートアプリです。</strong></p>
     </div>
 
@@ -191,11 +199,23 @@
       <div class="cta-card reveal">
         <img class="app-icon" src="/assets/img/mamori-note/icon.png" alt="まもりノート アイコン" width="252" height="252" loading="lazy" decoding="async">
         <h3>まもりノート</h3>
-        <p>メモ・写真・手書きと、パスワードの保管庫(Pro)を1つにまとめた、広告のないノートアプリです。</p>
+        <p>メモ・写真・手書きと、パスワードの保管庫(Pro)、家族への引き継ぎ(Pro)を1つにまとめた、広告のないノートアプリです。</p>
         <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.yuichisato.mamorinote" target="_blank" rel="noopener">📲 Google Play で見る(Android 版)</a>
         <a class="play-badge" href="https://apps.microsoft.com/detail/9n373n0tb663?hl=ja-jp" target="_blank" rel="noopener">Microsoft Store で見る(Windows 版)</a>
         <p class="app-note">※ ダウンロードは無料です。Pro はアプリ内購入(買い切りと年額の定期購入)で、Windows 版での購入は準備中です。iPhone・iPad 版も準備中です。</p>
       </div>
+
+      <h2>もしもの時に、家族へ渡せるもの</h2>
+      <p>家族に伝えておきたいメモと、パスワードの保管庫の項目を選んで、引き継ぎの資料にまとめられます。作るのは Pro で、設定の「もしもの時の引き継ぎ」から作ります。作り方は3つから選べます。</p>
+      <ul>
+        <li><strong>中身を載せた紙のシート</strong>: 印刷して保管します。家族は、アプリがなくても読めます。紙を手にした人はだれでも読めるので、しまう場所に気をつけてください。</li>
+        <li><strong>開き方のシートと、引き継ぎファイル(.mamori)</strong>: 中身は、合言葉で暗号化したファイルに入ります。シートには、ファイルの開き方を印刷します。</li>
+        <li><strong>引き継ぎファイルだけ</strong>: 合言葉は、ファイルとは別の方法・別の場所で伝えます。</li>
+      </ul>
+      <p>家族へのことばと、作った人の名前も入れられます(どちらも任意)。</p>
+      <p>家族がファイルを受け取ったときは、まもりノートの「引き継ぎ・受け取ったファイルを開く」で開きます。見る・印刷する・ふつうのメモを取り込むのは無料です(保管庫の項目と、鍵つきだったメモの取り込みは Pro)。いま受け取れるのは Android 版と Windows 版で、iPhone・iPad 版は準備中です。</p>
+      <p class="app-note">※ 合言葉は、アプリにも開発者の手元にも残りません。開発者が合言葉を調べ直したり、ファイルを開き直したりすることはできないので、作ったあとの確認の画面で、控えを必ず確かめてください。あとでメモを書き換えても、作ったファイルは変わらないので、作り直します。遺言の代わりではなく、法的な効力はありません。相続などの手続きは、必要に応じて専門家に確認してください。エンディングノートの決まった書き込み欄(ひな形)はなく、メモに自由に書きます。</p>
+
 
       <h2>どんな人におすすめですか？</h2>
       <p>次のような方に向いています。</p>
@@ -226,7 +246,7 @@
             <tr><td>もしもの時の引き継ぎ</td><td>家族に渡すメモと保管庫の項目を選び、引き継ぎシート(印刷・PDF)と、合言葉で暗号化したファイルを作る(作るのは Pro)。受け取ったファイルを見る・印刷するのは無料</td></tr>
             <tr><td>書き出しと読み込み</td><td>データを、合言葉で暗号化した1つのファイル(.mamori)に書き出し、別の端末で読み込める。書き出しは無料。鍵つきの中身と保管庫の項目の読み込みは Pro</td></tr>
             <tr><td>かんたん表示</td><td>文字とボタンを大きくし、細かい操作を隠せる</td></tr>
-            <tr><td>ステッカーと表紙</td><td>サイ＆ジーノのステッカーとフォルダの表紙のテーマ。無料でステッカー8種類・表紙3種類、Pro でステッカー40種類・表紙9種類</td></tr>
+            <tr><td>ステッカーと表紙</td><td>サイ＆ジーノのステッカーとフォルダの表紙のテーマ。無料でステッカー8種類・表紙3種類、Pro でステッカー40種類・表紙17種類</td></tr>
           </tbody>
         </table>
       </div>
@@ -283,8 +303,12 @@
         <p>A. iPhone・iPad・Android・Windows 向けのアプリで、いまは Android 版を Google Play で、Windows 版を Microsoft Store で公開しています。iPhone・iPad 版は準備中です。</p>
       </div>
       <div class="faq-item">
+        <h3>Q. 家族には何が渡りますか？</h3>
+        <p>A. 選んだメモと保管庫の項目を、紙の引き継ぎシートか、合言葉で暗号化した引き継ぎファイル(.mamori)で渡せます。紙のシートだけなら、家族はアプリが要りません。ファイルは、家族がまもりノートで開きます(いま受け取れるのは Android 版と Windows 版)。作るのは Pro で、見る・印刷するのは無料です。</p>
+      </div>
+      <div class="faq-item">
         <h3>Q. 1台で買った Pro を、ほかの端末でも使えますか？</h3>
-        <p>A. 同じ回復キーでつなぎ、同じ同期先(Google Drive か iCloud)で同期している端末どうしなら、どれか1台で購入した Pro をほかの端末でも使えます。</p>
+        <p>A. 同じ回復キーでつなぎ、同じ同期先(Google Drive か iCloud)で同期している端末どうしなら、どれか1台で購入した Pro をほかの端末でも使えます。ただし、iPhone・iPad 版(準備中)では、ほかのストアで買った Pro は受け付けません。Android と Windows の間は、Google Drive の同期で使えます。</p>
       </div>
 
       <div class="cta-card reveal">
