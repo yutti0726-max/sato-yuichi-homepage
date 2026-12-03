@@ -170,7 +170,8 @@ document.addEventListener('DOMContentLoaded', () => {
   /* LINE スタンプ(LINE STORE。store.line.me/stickershop/product/<番号>/<言語>) */
   const LINE_STICKER_NAMES = {
     '37485840': 'Sai & Jino Everyday Stickers (static)',
-    '37652018': 'Sai & Jino Kind Reactions (animated)'
+    '37652018': 'Sai & Jino Kind Reactions (animated)',
+    '38273790': 'Zatsumaru Sassy Moves (animated)'
   };
 
   const isCustomFacesPage = () => /^\/(en\/|zh\/)?garmin\/custom\//.test(location.pathname);
