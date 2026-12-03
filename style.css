@@ -1944,8 +1944,3 @@ html[lang="zh-Hant"] body {
   font-size: 0.9rem;
   line-height: 1.8;
 }
-.contact-btn[data-form-url="TODO"] {
-  opacity: 0.6;
-  cursor: default;
-  pointer-events: none;
-}
