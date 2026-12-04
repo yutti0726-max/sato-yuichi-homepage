@@ -205,6 +205,25 @@
         <li><strong>Internet access</strong>: Used for sync and backup (Pro) and the other purposes listed in section 9.</li>
       </ul>
 
+      <h3>8.3 Writing events to your calendar (Android, Pro)</h3>
+      <p>On Android, only when you turn on the setting in Pro that also adds reminders to the calendar can the App write your reminders as events to a calendar on your device. If you do not turn it on, this feature is not used and the calendar permissions are not requested.</p>
+      <ul>
+        <li><strong>Permissions</strong>: When you turn it on, after an explanation screen, the operating system's permission screen asks for two permissions: reading the calendar (READ_CALENDAR) and writing to the calendar (WRITE_CALENDAR). Reading is used to list the calendars you can write to, and to check, before changing or deleting an event, whether the App wrote it. The App does not extract or send the contents of your other events.</li>
+        <li><strong>Where events are written</strong>: Before writing, you choose one of the writable calendars on your device. If you choose a calendar of an account, such as Google Calendar, the events may leave your device through that account's sync.</li>
+        <li><strong>What is written</strong>: The reminder's title and date and time, and one line of description. For a reminder on a locked note, the title is hidden and replaced with a fixed label meaning "locked note". The body of the note is not included.</li>
+        <li><strong>Sending to us</strong>: The App does not send the events it writes to us.</li>
+        <li><strong>Changes and deletion</strong>: When you change a reminder, the event is updated. When you remove (delete) a reminder, the event is deleted.</li>
+        <li><strong>When you turn it off</strong>: The App deletes the events it wrote. Before deleting, it checks three things: the calendar you chose, the event IDs it kept, and the one line of description it wrote. It does not touch events that do not match. It also removes the events when you no longer have Pro.
+          <ul>
+            <li>An event that is a one-time event and already in the past is left in place even when you turn it off.</li>
+            <li>If you revoked the calendar permission before turning it off, the events cannot be deleted. In that case the App tells you, and you can delete them in your calendar app.</li>
+            <li>An event whose description you edited in the calendar app can no longer be told apart as the App's, so the App does not touch it.</li>
+          </ul>
+        </li>
+        <li><strong>When you delete the App</strong>: The events it wrote stay in your calendar.</li>
+        <li>The iPhone, iPad and Windows versions do not have this feature at present.</li>
+      </ul>
+
       <h2>9. Who the App communicates with</h2>
       <p>The App communicates with the following. Except for the Google Play purchase component on Android (which communicates each time the App starts), it does so depending on the features you use. It does not communicate with any server of ours. The fonts used on screen and in PDFs are included in the App.</p>
       <ul>
@@ -243,7 +262,7 @@
       </ul>
 
       <h2>12. Sharing with third parties</h2>
-      <p>We do not sell personal information. As we receive no information through the App, we have none to pass on to any third party. As described in section 9, the App communicates directly with Google, Apple and the app stores. Data placed in your cloud is encrypted on your device before it is sent. On Android, the Google Play purchase component sends diagnostic logs to Google each time the App starts, as described in section 7.2. Also on Android, if you turn on "Search text in photos and handwriting", ML Kit sends usage statistics to Google as described in section 7.1. Files you give to others with "Send notes" go to the people and by the means you choose, and do not pass through us (see 11).</p>
+      <p>We do not sell personal information. As we receive no information through the App, we have none to pass on to any third party. As described in section 9, the App communicates directly with Google, Apple and the app stores. Data placed in your cloud is encrypted on your device before it is sent. On Android, the Google Play purchase component sends diagnostic logs to Google each time the App starts, as described in section 7.2. Also on Android, if you turn on "Search text in photos and handwriting", ML Kit sends usage statistics to Google as described in section 7.1. Also on Android, if you turn on the setting that also adds reminders to the calendar and choose a calendar of an account, the events the App wrote may be passed to the account provider (such as Google) through that account's sync (see section 8.3). Files you give to others with "Send notes" go to the people and by the means you choose, and do not pass through us (see 11).</p>
 
       <h2>13. Children</h2>
       <p>The App is not directed at children. No personal information about any user, including children, is collected through the App.</p>
@@ -252,7 +271,7 @@
       <p>We do not hold your data, so you delete it yourself in the following ways.</p>
       <ul>
         <li><strong>Delete in the App</strong>: Deleted notes go to the Trash, where you can restore them for 30 days.</li>
-        <li><strong>Delete the App</strong>: Data stored on the device is deleted. If you use a backup of the device itself, your data may be included in that backup (see section 3). On iPhone, iPad and Windows, keys and sign-in information may remain in the operating system's key storage (such as the keychain) even after you delete the App. The contents of your notes and other data do not remain there.</li>
+        <li><strong>Delete the App</strong>: Data stored on the device is deleted. On Android, events written to the calendar stay in the calendar (see section 8.3). If you use a backup of the device itself, your data may be included in that backup (see section 3). On iPhone, iPad and Windows, keys and sign-in information may remain in the operating system's key storage (such as the keychain) even after you delete the App. The contents of your notes and other data do not remain there.</li>
         <li><strong>Delete the cloud folder</strong>: Delete the "まもりノート" folder in your Google Drive or iCloud. If a device that uses sync still has the App, the folder may be recreated from the data remaining on that device. To delete your cloud data as well, first do the following for your storage, and then delete the folder.
           <ul>
             <li>Google Drive: delete the App on all of your devices, or revoke the App's access in your Google account. A folder deleted in Google Drive is moved to the Drive trash. To delete it completely, delete it from the Drive trash as well.</li>
@@ -276,7 +295,7 @@
       <a href="mailto:yutti0726@gmail.com">yutti0726@gmail.com</a></p>
       <p>Information you send us by email is used only to reply to you.</p>
 
-      <p class="gear-note">Effective date: November 2, 2026<br>Last updated: November 20, 2026</p>
+      <p class="gear-note">Effective date: November 2, 2026<br>Last updated: December 5, 2026</p>
 
     </div>
   </div>
