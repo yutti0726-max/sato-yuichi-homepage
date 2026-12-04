@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/"/>
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/column/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/"/>
@@ -2373,7 +2373,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/apps/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/apps/"/>
@@ -3320,5 +3320,13 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/column/haglog-baby-record-guide.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/haglog-baby-record-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/column/haglog-baby-record-guide.html"/>
   </url>
 </urlset>
