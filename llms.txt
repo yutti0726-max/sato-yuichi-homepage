@@ -1,11 +1,15 @@
-# Yuichi Sato (佐藤雄一) — Android apps, practical Kindle guides, and how-to columns
+# SIGN by Yuichi Sato (佐藤雄一) — apps, Garmin watch faces, books and LINE stickers
 
-> Personal site of Yuichi Sato, an entrepreneur and Android app developer based in
-> Hokkaido, Japan. The site publishes free Android utility apps, practical Kindle
-> books, and a large library of how-to columns on smartphone file conversion, PDF
-> editing, PC building, scuba diving, and hobbies. Every page is available in
-> Japanese (default), English (/en/), and Simplified Chinese (/zh/) with matching
-> hreflang. Canonical host: https://yuichi-sato.com
+> SIGN is the maker name of Yuichi Sato (佐藤雄一), an entrepreneur and app developer
+> based in Hokkaido, Japan; his products are published as "SIGN by Yuichi Sato". This
+> personal site covers his free-to-download Android apps, a Windows app on the
+> Microsoft Store (Mamori Note), watch faces, data fields and apps for Garmin watches
+> (Connect IQ; independent work, not official Garmin products), paperback logbooks and
+> Kindle books, and LINE stickers of the SIGN characters Sai & Jino and Zatsumaru, plus
+> a large library of how-to columns on smartphone file conversion, PDF editing, PC
+> building, scuba diving, and hobbies. Every page is available in Japanese (default),
+> English (/en/), and Simplified Chinese (/zh/) with matching hreflang. Canonical host:
+> https://yuichi-sato.com
 
 ## Key pages
 
