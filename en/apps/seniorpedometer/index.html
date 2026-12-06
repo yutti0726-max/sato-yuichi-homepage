@@ -110,7 +110,17 @@
     {
       "@type": "Question",
       "name": "What is the watch-over alert?",
-      "acceptedAnswer": { "@type": "Answer", "text": "In “Watch-over alert settings” you register a family member's phone number and turn the alert on. On a day when your step count is still zero at around 3 p.m., the app sends one SMS to that number, so family who live apart can notice early. It sends only to the registered number. The number is saved on your device and never sent to the developer (if device backup is on, it may be included in Android's automatic backup or in the data moved to a new phone), and a test-send button lets you check that it arrives. It is not a guarantee of anyone's safety, and the message may not arrive depending on signal, battery and device settings. SMS charges may apply depending on your mobile plan." }
+      "acceptedAnswer": { "@type": "Answer", "text": "In “Watch-over alert settings” you register a family member's phone number and turn the alert on. On a day when your step count is still zero at around 3 p.m., the app sends one SMS to that number, so family who live apart can notice early. On a day when counting stopped and your steps aren't known, it tells them that instead of “0 steps” (when it can't tell which, it says “0 steps, or counting may have been stopped”). It sends only to the registered number. The number is saved on your device and never sent to the developer (if device backup is on, it may be included in Android's automatic backup or in the data moved to a new phone), and a test-send button lets you check that it arrives. You can pause the alert just for today with “Pause the alert just for today” (it turns back on by itself the next day), and the settings screen shows whether the last automatic alert was sent. It is not a guarantee of anyone's safety, and the message may not arrive depending on signal, battery and device settings. SMS charges may apply depending on your mobile plan." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can the app tell me if step counting has stopped?",
+      "acceptedAnswer": { "@type": "Answer", "text": "In the Android version, the top of the screen shows when steps were last counted. If counting was stopped, for example by battery saving, a notice appears, and tapping it opens battery settings. After an app update, counting restarts by itself without opening the app. On some phones, a stop may not be detectable." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I pause the watch-over alert for just one day?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. “Pause the alert just for today” in the watch-over alert settings skips only that day's 3 p.m. alert, and it turns back on by itself the next day. You can also cancel the pause. The same screen shows whether the last automatic alert was sent (Android version)." }
     }
   ]
 }
@@ -155,7 +165,7 @@
       <p class="breadcrumb"><a href="/en/">Home</a> &gt; <a href="/en/apps/">Apps</a> &gt; Rakuraku Step Counter</p>
       <span class="article-tag">Health &amp; Apps</span>
       <h1>Rakuraku Step Counter | No-Button Pedometer for Seniors</h1>
-      <p class="article-meta">Updated: November 1, 2026</p>
+      <p class="article-meta">Updated: December 6, 2026</p>
       <p class="article-lead">Tried a step-counting app before and gave up because it was too fiddly? Rakuraku Step Counter ("easy step counter") tracks your steps automatically with no buttons to press — built to be easy for seniors to use. Step banking never punishes a short day, and Share with Family lets you report today's walk to family in one tap.</p>
       <p><strong>In short: install it, grant one permission, and from then on your steps are tracked automatically just by carrying your phone. Extra steps bank up over time, and a family member can hear about it with a single tap.</strong></p>
     </div>
@@ -192,7 +202,8 @@
             <tr><td>Voice Readout</td><td>Have today's step total read aloud, no need to look at the screen</td></tr>
             <tr><td>Peer Comparison</td><td>Compares your 7-day average against national averages by age group and sex (ages 20–64 and 65+, men and women)</td></tr>
             <tr><td>Share with Family</td><td>Send today's steps, calories and current rank to family in one tap, via LINE, email, or any messaging app</td></tr>
-            <tr><td>Watch-Over Alert (optional)</td><td>When you turn it on, the app sends an SMS to a family member's number you registered if your step count is still zero at around 3 p.m. It explains what it sends before asking for the “Send SMS” permission, and has a test-send button. It is not a guarantee of anyone's safety</td></tr>
+            <tr><td>Tracking Status (Android)</td><td>Shows when steps were last counted at the top of the screen. If counting was stopped (for example by battery saving), a notice appears; tap it to open battery settings. After an app update, counting restarts by itself without opening the app</td></tr>
+            <tr><td>Watch-Over Alert (optional)</td><td>When you turn it on, the app sends an SMS to a family member's number you registered if your step count is still zero at around 3 p.m. On a day when counting stopped and your steps aren't known, the message says so instead of “0 steps”. You can pause it just for today (it turns back on by itself tomorrow), and the settings screen shows whether the last automatic alert was sent. It explains what it sends before asking for the “Send SMS” permission, and has a test-send button. It is not a guarantee of anyone's safety</td></tr>
           </tbody>
         </table>
       </div>
@@ -205,12 +216,13 @@
       <h2>How it works</h2>
       <p>After installing, just grant the one permission needed for step tracking (physical activity) and you're set up. From there, steps are counted automatically as you carry your phone around. Add the widget to your home screen and today's step count is visible at a glance, no app-opening required.</p>
 
-      <div class="note-box">Free to download and use, with a banner ad at the bottom of the screen (there are no in-app purchases). The watch-over alert sends an SMS to the number you registered on days when your step count is zero; it is not a guarantee of anyone's safety, and the message may not arrive depending on signal, battery and device settings. SMS charges may apply depending on your mobile plan. Rakuraku Step Counter is available for Android on Google Play. An iPhone version is planned for the App Store and will be released after Apple's review (see "<a href="#iphone">About the iPhone version</a>" below).</div>
+      <div class="note-box">Free to download and use, with a banner ad at the bottom of the screen (there are no in-app purchases). The watch-over alert sends an SMS to the number you registered on days when your step count is zero, or when counting stopped and your steps aren't known; it is not a guarantee of anyone's safety, and the message may not arrive depending on signal, battery and device settings. SMS charges may apply depending on your mobile plan. Rakuraku Step Counter is available for Android on Google Play. An iPhone version is planned for the App Store and will be released after Apple's review (see "<a href="#iphone">About the iPhone version</a>" below).</div>
 
       <h2 id="iphone">About the iPhone version</h2>
       <ul>
         <li>The iPhone version also shows your steps in large print, with titles and the journey map, step savings, read-aloud, comparison with others, history and sending to family. It reads the steps your iPhone records on its own when you open the app.</li>
         <li>The watch-over alert of the Android version (an automatic SMS on days with zero steps) is not available on iPhone, because iPhone apps can't send messages automatically.</li>
+        <li>The notice shown when counting has stopped (with its shortcut to battery settings), “Pause the alert just for today”, the display of whether the last automatic alert was sent, and automatic restart of counting after an app update are features of the Android version only, and are not in the iPhone version yet.</li>
         <li>Instead, the iPhone version has a family reminder: every day at 3 p.m. a notification appears, and tapping it prepares a message with today's steps to the family member you saved. The message is sent only when you press Send.</li>
         <li>Encouragement messages and titles appear when you open the app. There is no widget. Walking without your iPhone isn't counted, and your iPhone keeps about a week of steps.</li>
         <li>Free to use, with a banner ad at the bottom of the screen (no in-app purchases).</li>
@@ -254,7 +266,15 @@
       </div>
       <div class="faq-item">
         <h3>Q. What is the watch-over alert?</h3>
-        <p>A. In “Watch-over alert settings” you register a family member's phone number and turn the alert on. On a day when your step count is still zero at around 3 p.m., the app sends one SMS to that number, so family who live apart can notice early. It sends only to the registered number. The number is saved on your device and never sent to the developer (if device backup is on, it may be included in Android's automatic backup or in the data moved to a new phone), and a test-send button lets you check that it arrives. It is not a guarantee of anyone's safety, and the message may not arrive depending on signal, battery and device settings. SMS charges may apply depending on your mobile plan.</p>
+        <p>A. In “Watch-over alert settings” you register a family member's phone number and turn the alert on. On a day when your step count is still zero at around 3 p.m., the app sends one SMS to that number, so family who live apart can notice early. On a day when counting stopped and your steps aren't known, it tells them that instead of “0 steps” (when it can't tell which, it says “0 steps, or counting may have been stopped”). It sends only to the registered number. The number is saved on your device and never sent to the developer (if device backup is on, it may be included in Android's automatic backup or in the data moved to a new phone), and a test-send button lets you check that it arrives. You can pause the alert just for today with “Pause the alert just for today” (it turns back on by itself the next day), and the settings screen shows whether the last automatic alert was sent. It is not a guarantee of anyone's safety, and the message may not arrive depending on signal, battery and device settings. SMS charges may apply depending on your mobile plan.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. Can the app tell me if step counting has stopped?</h3>
+        <p>A. In the Android version, the top of the screen shows when steps were last counted. If counting was stopped, for example by battery saving, a notice appears, and tapping it opens battery settings. After an app update, counting restarts by itself without opening the app. On some phones, a stop may not be detectable.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. Can I pause the watch-over alert for just one day?</h3>
+        <p>A. Yes. “Pause the alert just for today” in the watch-over alert settings skips only that day's 3 p.m. alert, and it turns back on by itself the next day. You can also cancel the pause. The same screen shows whether the last automatic alert was sent (Android version).</p>
       </div>
 
       <div class="cta-card reveal">
