@@ -225,17 +225,25 @@
         <li>The iPhone, iPad and Windows versions do not have this feature at present.</li>
       </ul>
 
-      <h3>8.4 Microphone and voice recordings (Android, iPhone, iPad, Windows)</h3>
-      <p>The App uses the microphone only when you use "Record" to attach a voice recording to a note. If you do not use recording, the microphone is not used.</p>
+      <h3>8.4 Microphone and recordings</h3>
+      <p>The App uses the microphone only when you record audio to attach to a note. If you do not open the recording screen, the microphone is not used.</p>
       <ul>
-        <li><strong>Permission</strong>: The App asks for permission from the operating system for the first time when you tap "Record" on a note and the recording screen opens. On Android this is the recording permission (RECORD_AUDIO), on iPhone and iPad it is the microphone, and on Windows it is the "Privacy &gt; Microphone" setting. If you do not allow it, everything except recording still works.</li>
-        <li><strong>When it records</strong>: It records only from the moment you start on the recording screen until you stop. If the App moves to the background, you press Back, or the screen is closed, it stops at the point reached and saves what was recorded. It does not keep recording in the background.</li>
-        <li><strong>Where the recording is kept</strong>: A recording is kept as a file attached to the note, in the app's storage on the device, like photos. For a note in a locked folder, the contents, name and type are encrypted on the device (see 3).</li>
-        <li><strong>Sending to us</strong>: The App does not send your recordings to us.</li>
-        <li><strong>When it leaves the device</strong>: If you turn on sync and backup (Pro), a recording is encrypted on the device, like attached files, and then placed in your Google Drive or iCloud (see 4; recordings over 32 MB are not synced and stay only on the device that made them). Otherwise, when you use Send, Export or Handover, it goes where you chose in that action (see 11).</li>
-        <li><strong>Temporary files</strong>: While recording, the App writes the audio to a temporary place on the device. When you save (or discard), it tries to overwrite it with zeros and then deletes it. On iPhone and iPad it makes a temporary copy for playback and removes it the same way when playback stops. These temporary files are not encrypted, even for recordings in locked folders, and there is no guarantee that the overwrite reaches the original storage location. If the App crashes while recording, that recording is not kept, and the temporary file is deleted the next time the App starts.</li>
-        <li><strong>Deleting</strong>: A recording you delete in the App goes to the trash, like attached files.</li>
+        <li><strong>Permissions</strong>: Using the microphone requires the operating system's permission. On Android, iPhone and iPad, the operating system's permission screen asks for it when you open the recording screen.
+          <ul>
+            <li>Android: record audio (RECORD_AUDIO)</li>
+            <li>iPhone and iPad: microphone access</li>
+            <li>Windows: microphone access (you can turn it on or off in Windows Settings under Privacy &gt; Microphone)</li>
+          </ul>
+          If you do not allow it, you can still use everything else in the App. You can withdraw the permission later in the operating system's settings.
+        </li>
+        <li><strong>Where audio is recorded</strong>: Audio is recorded on your device. The App does not send your recordings to us, and does not use the network to record.</li>
+        <li><strong>When audio is recorded</strong>: Only from when you press the record button on the recording screen until recording stops. When the App goes to the background (on Android, iPhone and iPad: going to the Home screen, switching to another app, or turning off the screen; on Windows: minimizing the window), the App stops and saves the recording up to that point. It does not keep recording in the background.</li>
+        <li><strong>Storage</strong>: Recordings are kept as files attached to notes (m4a) in the App's storage on your device, and are handled like other attached files (see section 3). For recordings on notes in locked folders, the contents, names and types are encrypted on your device.</li>
+        <li><strong>Temporary files</strong>: While you record, audio is written to a temporary place on your device and deleted when you save or cancel. Even for notes in locked folders, this temporary file is not encrypted while recording. On iPhone and iPad, an unencrypted copy is also made in a temporary place while a recording plays, and deleted when playback stops or in similar cases. Any that remain if the App ends unexpectedly are deleted the next time the App starts.</li>
+        <li><strong>Sync (Pro)</strong>: If you use sync and backup, recordings are encrypted on your device, like your other notes, before they are placed in the "Mamori Note" folder in your own Google Drive or iCloud (see section 4). Recordings over 32 MB (roughly 70 minutes; shorter on some devices) are not synced and stay only on the device where they were recorded (they are not included in backup generations either).</li>
+        <li><strong>When recordings leave your device</strong>: Apart from sync, recordings leave your device when you export, create a handover, send notes, or open a recording in another app (see section 11), and when they are included in a backup of the device itself (see section 3).</li>
       </ul>
+      <p>Recording is available on each type of device from the version of the App that supports it.</p>
 
       <h2>9. Who the App communicates with</h2>
       <p>The App communicates with the following. Except for the Google Play purchase component on Android (which communicates each time the App starts), it does so depending on the features you use. It does not communicate with any server of ours. The fonts used on screen and in PDFs are included in the App.</p>
