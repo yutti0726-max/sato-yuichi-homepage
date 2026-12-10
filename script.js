@@ -157,6 +157,8 @@ document.addEventListener('DOMContentLoaded', () => {
     'fe029fb8-c6b1-4b6e-b3d2-3ac25c13a2d4': 'Multitime',
     '737315f9-223d-4f3d-b7d3-1bc78ac2b70f': 'Multitime Pro',
     '735866ea-b92b-45f6-a148-a1b6a345e642': 'Platina',
+    'dd229b8d-51fc-4e8c-98c2-3637a77ca646': 'Snow Village',
+    'c24e956f-0ef4-4105-ab51-410e4c0b95e3': 'Lustre',
     '49a04616-6cd6-49b3-8333-a86bfda44905': 'Tide Phase',
     'c35a01ea-2d30-4a48-8047-d9c9c92620f8': 'Tide Phase Lite',
     'c26d9468-9a73-4932-aadd-7ce45b962118': 'Kichijitsu',
