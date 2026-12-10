@@ -17,6 +17,10 @@ GA4(測定ID G-KVFRTBGBBQ)は追加設定なしでUTMを読み取るので、「
 - **シリーズの動画の投稿の `utm_content`**(2026-11-19 追加): 名前は `行き先_シリーズ_話` にそろえる。
   - 例: `line_stickers_sjn_ep47`(行き先 `line_stickers`・シリーズ `sjn`・話 `ep47`)。
   - 例: `garmin_sai_jino_sjn_ep66`(行き先 `garmin_sai_jino`・シリーズ `sjn`・話 `ep66`。話の番号はその回の数字にする。サイ＆ジーノの連載からのウォッチフェイス「Sai and Jino」のページ `/garmin/sai-jino/`・`/en/garmin/sai-jino/`・`/zh/garmin/sai-jino/` への案内。第66・70・75話で使用)。
+  - 例: `links_lnc_ep03`(行き先 `links`・シリーズ `lnc`・話 `ep03`。新作ウォッチフェイス Snow Village(雪の町)の告知。リンク集 `/links/`・`/en/links/`・`/zh/links/` へ送り、`utm_campaign=launch` を使う)。
+    - 例の URL(Xの投稿): `https://yuichi-sato.com/links/?utm_source=x&utm_medium=social&utm_campaign=launch&utm_content=links_lnc_ep03`
+  - 例: `links_lnc_ep04`(同じシリーズの第4話。新作ウォッチフェイス Lustre(ラストル)の告知。送り先と `utm_campaign=launch` は ep03 と同じ)。
+    - 例の URL(Xの投稿): `https://yuichi-sato.com/links/?utm_source=x&utm_medium=social&utm_campaign=launch&utm_content=links_lnc_ep04`
   - 例: `kuchiwaru_ep21`(シリーズ `kuchiwaru`・話 `ep21`)。ザツまるの投稿はリンク集 `/links/` へ送っていて、いまは行き先を付けていない(第1〜20話の投稿文で確認。2026-11-19)。
   - 「どれが好き？」の投稿は、上の表のとおり `gfq<回>_<製品>`(例 `gfq01_empress`)のままにする。
   - 前から使っている値(`line_stickers_sjn_ep37`・`kuchiwaru_ep12`・`gfq02_platina` など)は変えない。
