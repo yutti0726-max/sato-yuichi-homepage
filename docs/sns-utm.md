@@ -16,6 +16,7 @@ GA4(測定ID G-KVFRTBGBBQ)は追加設定なしでUTMを読み取るので、「
 - 値は半角英小文字・数字・アンダースコアだけにする(日本語は文字化けして集計が割れるため)。
 - **シリーズの動画の投稿の `utm_content`**(2026-11-19 追加): 名前は `行き先_シリーズ_話` にそろえる。
   - 例: `line_stickers_sjn_ep47`(行き先 `line_stickers`・シリーズ `sjn`・話 `ep47`)。
+  - 例: `garmin_sai_jino_sjn_ep66`(行き先 `garmin_sai_jino`・シリーズ `sjn`・話 `ep66`。話の番号はその回の数字にする。サイ＆ジーノの連載からのウォッチフェイス「Sai and Jino」のページ `/garmin/sai-jino/`・`/en/garmin/sai-jino/`・`/zh/garmin/sai-jino/` への案内。第66・70・75話で使用)。
   - 例: `kuchiwaru_ep21`(シリーズ `kuchiwaru`・話 `ep21`)。ザツまるの投稿はリンク集 `/links/` へ送っていて、いまは行き先を付けていない(第1〜20話の投稿文で確認。2026-11-19)。
   - 「どれが好き？」の投稿は、上の表のとおり `gfq<回>_<製品>`(例 `gfq01_empress`)のままにする。
   - 前から使っている値(`line_stickers_sjn_ep37`・`kuchiwaru_ep12`・`gfq02_platina` など)は変えない。
