@@ -173,7 +173,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const LINE_STICKER_NAMES = {
     '37485840': 'Sai & Jino Everyday Stickers (static)',
     '37652018': 'Sai & Jino Kind Reactions (animated)',
-    '38273790': 'Zatsumaru Sassy Moves (animated)'
+    '38273790': 'Zatsumaru Sassy Moves (animated)',
+    '38338981': 'Zatsumaru Sassy Replies (static)'
   };
 
   const isCustomFacesPage = () => /^\/(en\/|zh\/)?garmin\/custom\//.test(location.pathname);
