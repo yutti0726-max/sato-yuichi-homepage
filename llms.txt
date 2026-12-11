@@ -134,6 +134,7 @@
 - [PC case selection mistakes — airflow and cable planning matter more than looks](https://yuichi-sato.com/column/pc-case-airflow-build-planning.html)
 - [Mouse and keyboard: "fit" over "spec"](https://yuichi-sato.com/column/pc-input-devices-fit-over-spec.html)
 - [Solving PC audio problems — sound-board noise and headphone use](https://yuichi-sato.com/column/pc-audio-soundcard-headphones.html)
+- [My four favorite gadgets right now — a 12-button mouse, a quiet key switch, a marine watch and a watch-scratch palm pad](https://yuichi-sato.com/column/pc-mouse-keyswitch-watch-favorites.html) (English: https://yuichi-sato.com/en/column/pc-mouse-keyswitch-watch-favorites.html)
 - [Building a silent mechanical keyboard for late-night work — Keychron Q3 Ultra 8K custom](https://yuichi-sato.com/column/keyboard-mod-silent-typing.html)
 - [Laptop + eGPU: a space-saving desk setup connected by a single USB-C cable](https://yuichi-sato.com/column/portable-egpu-desk-setup.html)
 
