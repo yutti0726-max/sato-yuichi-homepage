@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/column/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/"/>
@@ -293,7 +293,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/column/keyboard-mod-silent-typing.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/keyboard-mod-silent-typing.html"/>
@@ -663,7 +663,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/en/column/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/"/>
@@ -673,7 +673,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/zh/column/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/"/>
@@ -1183,7 +1183,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/en/column/keyboard-mod-silent-typing.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/keyboard-mod-silent-typing.html"/>
@@ -1193,7 +1193,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/zh/column/keyboard-mod-silent-typing.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/keyboard-mod-silent-typing.html"/>
@@ -1743,7 +1743,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/column/smartphone-garmin-quatix8-golf-diving.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/smartphone-garmin-quatix8-golf-diving.html"/>
@@ -1753,7 +1753,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/en/column/smartphone-garmin-quatix8-golf-diving.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/smartphone-garmin-quatix8-golf-diving.html"/>
@@ -1763,7 +1763,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/zh/column/smartphone-garmin-quatix8-golf-diving.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/smartphone-garmin-quatix8-golf-diving.html"/>
@@ -2383,7 +2383,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/column/home-office-desk-setup.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/home-office-desk-setup.html"/>
@@ -2393,7 +2393,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/en/column/home-office-desk-setup.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/home-office-desk-setup.html"/>
@@ -2403,7 +2403,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/zh/column/home-office-desk-setup.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/home-office-desk-setup.html"/>
@@ -3538,5 +3538,35 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/garmin/ebonite/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/garmin/ebonite/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/garmin/ebonite/"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/column/pc-mouse-keyswitch-watch-favorites.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/pc-mouse-keyswitch-watch-favorites.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/column/pc-mouse-keyswitch-watch-favorites.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/column/pc-mouse-keyswitch-watch-favorites.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/column/pc-mouse-keyswitch-watch-favorites.html"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/en/column/pc-mouse-keyswitch-watch-favorites.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/pc-mouse-keyswitch-watch-favorites.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/column/pc-mouse-keyswitch-watch-favorites.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/column/pc-mouse-keyswitch-watch-favorites.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/column/pc-mouse-keyswitch-watch-favorites.html"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/zh/column/pc-mouse-keyswitch-watch-favorites.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/column/pc-mouse-keyswitch-watch-favorites.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/column/pc-mouse-keyswitch-watch-favorites.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/column/pc-mouse-keyswitch-watch-favorites.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/column/pc-mouse-keyswitch-watch-favorites.html"/>
   </url>
 </urlset>
