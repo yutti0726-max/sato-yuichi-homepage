@@ -47,10 +47,12 @@
 
 ## Garmin Connect IQ (watch faces, data fields and apps)
 
-- [All Garmin watch faces, data fields and apps by type](https://yuichi-sato.com/garmin/): list of the 18 Connect IQ products by SIGN — luxury analog, digital, Japanese calendar, hiking/cycling data fields and timers — with free, paid and trial info (English: https://yuichi-sato.com/en/garmin/  ·  Chinese: https://yuichi-sato.com/zh/garmin/)
+- [All Garmin watch faces, data fields and apps by type](https://yuichi-sato.com/garmin/): list of the 20 Connect IQ products by SIGN — luxury analog, digital, Japanese calendar, hiking/cycling data fields and timers — with free, paid and trial info (English: https://yuichi-sato.com/en/garmin/  ·  Chinese: https://yuichi-sato.com/zh/garmin/)
 - [Aurum](https://yuichi-sato.com/garmin/aurum/): frameless gold watch face built like a fine dial — six finishes (four Grand Roman dials, Chronometer, Digital Luxe)
 - [Platina](https://yuichi-sato.com/garmin/platina/): platinum-tone luxury watch face — five finishes × three layouts (Dress, Moonphase, GMT)
 - [Lustre (ラストル)](https://yuichi-sato.com/garmin/lustre/): luxury analog watch face with a mother-of-pearl style dial (AI-generated dial image) — three finishes (Pearl White, Blush Pink, Mist Blue)
+- [Azurite (アズライト)](https://yuichi-sato.com/garmin/azurite/): luxury analog watch face with a deep navy sunburst dial (AI-generated dial image) — three finishes (Navy, Midnight, Steel Blue)
+- [Ebonite (エボナイト)](https://yuichi-sato.com/garmin/ebonite/): luxury analog watch face with a deep black brushed sunburst dial and gold batons (AI-generated dial image) — three finishes (Black, Bronze Black, Graphite)
 - [Tide Phase / Tide Phase Lite](https://yuichi-sato.com/garmin/tide-phase/): fishing watch face showing today's Japanese tide period (spring to neap) and moon age from the lunar calendar date — a guide, not tide times; paid version adds sunrise/sunset and a 7-day strip, Lite is free
 - [Empress](https://yuichi-sato.com/garmin/empress/): frameless jewelled chronograph watch face
 - [Overwatch](https://yuichi-sato.com/garmin/overwatch/): data face that switches between 5 layouts automatically
