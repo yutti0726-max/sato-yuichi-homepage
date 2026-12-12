@@ -162,6 +162,7 @@ document.addEventListener('DOMContentLoaded', () => {
     '68c8df74-f8da-4fa0-b0f0-14bbb7a9e551': 'Azurite',
     'f4ab3dc4-67ea-491f-8ae8-2af3a2324261': 'Ebonite',
     '50a5bd30-c61b-477c-bd34-906673a09165': 'Regent',
+    '451e3582-fb41-4d77-9666-97e2de4f691d': 'Brisk & Easy Walk',
     '49a04616-6cd6-49b3-8333-a86bfda44905': 'Tide Phase',
     'c35a01ea-2d30-4a48-8047-d9c9c92620f8': 'Tide Phase Lite',
     'c26d9468-9a73-4932-aadd-7ce45b962118': 'Kichijitsu',

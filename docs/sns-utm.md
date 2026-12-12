@@ -27,6 +27,8 @@ GA4(測定ID G-KVFRTBGBBQ)は追加設定なしでUTMを読み取るので、「
     - 例の URL(Xの投稿): `https://yuichi-sato.com/links/?utm_source=x&utm_medium=social&utm_campaign=launch&utm_content=links_lnc_ep06`
   - 例: `links_lnc_ep07`(同じシリーズの第7話。新作ウォッチフェイス Regent(リージェント)の告知。送り先と `utm_campaign=launch` は ep03 と同じ)。
     - 例の URL(Xの投稿): `https://yuichi-sato.com/links/?utm_source=x&utm_medium=social&utm_campaign=launch&utm_content=links_lnc_ep07`
+  - 例: `links_lnc_ep08`(同じシリーズの第8話。新作ウォッチアプリ Brisk & Easy Walk(インターバルウォーキングのタイマー)の告知。送り先と `utm_campaign=launch` は ep03 と同じ)。
+    - 例の URL(Xの投稿): `https://yuichi-sato.com/links/?utm_source=x&utm_medium=social&utm_campaign=launch&utm_content=links_lnc_ep08`
   - 例: `kuchiwaru_ep21`(シリーズ `kuchiwaru`・話 `ep21`)。ザツまるの投稿はリンク集 `/links/` へ送っていて、いまは行き先を付けていない(第1〜20話の投稿文で確認。2026-11-19)。
   - 「どれが好き？」の投稿は、上の表のとおり `gfq<回>_<製品>`(例 `gfq01_empress`)のままにする。
   - 前から使っている値(`line_stickers_sjn_ep37`・`kuchiwaru_ep12`・`gfq02_platina` など)は変えない。
