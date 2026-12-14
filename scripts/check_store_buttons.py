@@ -37,7 +37,7 @@ PENDING_WORDS = re.compile(
     r"|即将|准备|準備|尚未上架", re.I)
 # ストアの URL(href・JSON-LD・本文・llms.txt のどこにあっても拾う)
 STORE_URL = re.compile(r"https?://(?:play\.google\.com|apps\.apple\.com|apps\.microsoft\.com)/[^\s\"'<>)\]]+")
-STORE_NAMES = {"play": "Google Play", "appstore": "App Store", "msstore": "Microsoft Store"}
+STORE_NAMES = {"play": "Google Play", "appstore": "App Store", "msstore": "Microsoft Store", "garmin": "Garmin Connect IQ"}
 
 
 def store_key(url):

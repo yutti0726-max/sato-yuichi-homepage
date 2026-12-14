@@ -3689,4 +3689,34 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/books/my-100-saunas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/books/my-100-saunas/"/>
   </url>
+  <url>
+    <loc>https://yuichi-sato.com/en/garmin/totonou/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/garmin/totonou/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/garmin/totonou/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/garmin/totonou/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/garmin/totonou/"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/garmin/totonou/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/garmin/totonou/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/garmin/totonou/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/garmin/totonou/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/garmin/totonou/"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/zh/garmin/totonou/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/garmin/totonou/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/garmin/totonou/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/garmin/totonou/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/garmin/totonou/"/>
+  </url>
 </urlset>
