@@ -14,8 +14,8 @@
   gtag('config', 'G-KVFRTBGBBQ');
 </script>
 
-<title>GigaPulse｜在桌面小组件上查看流量、CPU与内存</title>
-<meta name="description" content="介绍可在桌面小组件上查看移动数据流量、CPU和内存使用情况的Android应用“GigaPulse”：应用流量排行、每月流量上限提醒，以及一键释放内存。">
+<title>GigaPulse：数据流量・流量管理・CPU｜在桌面小组件上查看流量</title>
+<meta name="description" content="介绍可在桌面小组件上查看移动数据流量、CPU和内存使用情况的Android应用“GigaPulse”：应用流量排行、流量预留、每月流量上限提醒，以及变慢时的检查。">
 <link rel="canonical" href="https://yuichi-sato.com/zh/apps/gigapulse/">
 <link rel="stylesheet" href="../../../style.css">
 <link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/apps/gigapulse/">
@@ -24,26 +24,27 @@
 <link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/apps/gigapulse/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yuichi-sato.com/zh/apps/gigapulse/">
-<meta property="og:title" content="GigaPulse｜在桌面小组件上查看流量、CPU与内存">
-<meta property="og:description" content="介绍可在桌面小组件上查看移动数据流量、CPU和内存使用情况的Android应用“GigaPulse”：应用流量排行、每月流量上限提醒，以及一键释放内存。">
+<meta property="og:title" content="GigaPulse：数据流量・流量管理・CPU｜在桌面小组件上查看流量">
+<meta property="og:description" content="介绍可在桌面小组件上查看移动数据流量、CPU和内存使用情况的Android应用“GigaPulse”：应用流量排行、流量预留、每月流量上限提醒，以及变慢时的检查。">
 <meta property="og:site_name" content="佐藤雄一">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://yuichi-sato.com/assets/img/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="GigaPulse｜在桌面小组件上查看流量、CPU与内存">
-<meta name="twitter:description" content="介绍可在桌面小组件上查看移动数据流量、CPU和内存使用情况的Android应用“GigaPulse”：应用流量排行、每月流量上限提醒，以及一键释放内存。">
+<meta name="twitter:title" content="GigaPulse：数据流量・流量管理・CPU｜在桌面小组件上查看流量">
+<meta name="twitter:description" content="介绍可在桌面小组件上查看移动数据流量、CPU和内存使用情况的Android应用“GigaPulse”：应用流量排行、流量预留、每月流量上限提醒，以及变慢时的检查。">
 <meta name="twitter:image" content="https://yuichi-sato.com/assets/img/og-image.png">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "GigaPulse",
+  "name": "GigaPulse：数据流量・流量管理・CPU",
+  "softwareVersion": "1.3.0",
   "url": "https://yuichi-sato.com/zh/apps/gigapulse/",
   "image": "https://yuichi-sato.com/assets/img/gigapulse-icon.png",
-  "description": "在桌面小组件上查看移动数据流量、CPU和内存使用情况的Android应用，支持应用流量排行、每月流量上限提醒和一键释放内存。",
+  "description": "在桌面小组件上查看移动数据流量、CPU和内存使用情况的Android应用，支持应用流量排行、流量预留、每月流量上限提醒和变慢时的检查。",
   "operatingSystem": "Android",
   "applicationCategory": "UtilitiesApplication",
   "publisher": { "@type": "Organization", "@id": "https://yuichi-sato.com/#sign", "name": "SIGN" },
@@ -79,8 +80,23 @@
     },
     {
       "@type": "Question",
-      "name": "释放内存真的能腾出内存吗？",
-      "acceptedAnswer": { "@type": "Answer", "text": "一键请求Android结束未使用应用的后台处理，可以对比释放前后的内存使用率，但效果是暂时的。" }
+      "name": "什么是流量预留？",
+      "acceptedAnswer": { "@type": "Answer", "text": "可以按日期和容量（GB）预先留出旅行等日子要用的流量。“每天可用的量”会扣除本周期内的预留量后计算。" }
+    },
+    {
+      "@type": "Question",
+      "name": "觉得网络变慢时，可以做什么？",
+      "acceptedAnswer": { "@type": "Answer", "text": "在设备标签页点击“检查”，会查看发热状态（Android 10及以上）、省电模式、流量节省程序、飞行模式、连接类型、是否已连接互联网和VPN，并提示接下来可以尝试的事。更改设置由您自己进行，应用不会更改。" }
+    },
+    {
+      "@type": "Question",
+      "name": "咨询卡片会自动发送吗？",
+      "acceptedAnswer": { "@type": "Answer", "text": "不会。应用不会自行发送。它把机型、Android版本、应用版本、检查结果和备注整理成一段文字，确认内容后，可选择分享或通过邮件发送。不包含流量数据和应用名称。" }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么要显示内存数值？",
+      "acceptedAnswer": { "@type": "Answer", "text": "仅供参考。Android会自动管理内存，并在需要时结束后台应用。GigaPulse只显示内存数值，不具备让设备变快或优化内存的功能。" }
     },
     {
       "@type": "Question",
@@ -139,9 +155,9 @@
     <div class="article-header">
       <p class="breadcrumb"><a href="/zh/">首页</a> ＞ <a href="/zh/apps/">应用</a> ＞ GigaPulse</p>
       <span class="article-tag">工具・应用</span>
-      <h1>GigaPulse｜在桌面小组件上查看流量、CPU与内存</h1>
-      <p class="article-meta">更新日期：2026年10月18日</p>
-      <p class="article-lead">流量够用吗？GigaPulse是一款Android应用，可以在桌面小组件上直观显示移动数据流量、CPU和内存的使用情况。还能看出是哪些应用在使用流量，帮助你避免流量超标。</p>
+      <h1>GigaPulse：数据流量・流量管理・CPU</h1>
+      <p class="article-meta">更新日期：2026年12月14日（版本1.3.0）</p>
+      <p class="article-lead">流量够用吗？GigaPulse是一款Android应用，可以在桌面小组件上直观显示移动数据流量、CPU和内存的使用情况。还能看出是哪些应用在使用流量，可以为旅行等日子预先留出流量，并在网络变慢时进行检查。</p>
       <p><strong>简单来说，只要看一眼桌面，就能知道今天和本月的流量用量，接近上限时还会用通知提醒你。</strong></p>
     </div>
 
@@ -150,7 +166,7 @@
       <div class="cta-card reveal">
         <img class="app-icon" src="/assets/img/gigapulse-icon.png" alt="GigaPulse 图标" width="252" height="252" loading="lazy" decoding="async">
         <h3>GigaPulse</h3>
-        <p>在桌面上一眼看到数据流量、CPU和内存，附带应用流量排行和上限提醒。</p>
+        <p>在桌面小组件上显示数据流量、CPU和内存，附带应用流量排行、流量预留和上限提醒。</p>
         <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.satoyuichi.gigapulse" target="_blank" rel="noopener">📲 免费下载</a>
       </div>
 
@@ -161,7 +177,8 @@
         <li>想知道是哪些应用在使用流量的人</li>
         <li>想在桌面上一眼看到流量、CPU和内存状况的人</li>
         <li>想知道月底预计用量和每天可用流量的人</li>
-        <li>想一键整理后台应用的人</li>
+        <li>想为旅行等日子预先留出流量的人</li>
+        <li>觉得网络变慢时，想检查发热、省电模式、连接类型等状态的人</li>
       </ul>
 
       <h2>主要功能</h2>
@@ -169,28 +186,38 @@
         <table>
           <thead><tr><th>功能</th><th>可以做什么</th></tr></thead>
           <tbody>
-            <tr><td>桌面小组件</td><td>始终显示今天的流量和本月的流量。CPU和内存使用率可选，点按即可打开应用，点按闪电按钮可释放内存</td></tr>
+            <tr><td>桌面小组件</td><td>始终显示今天的流量和本月的流量。CPU和内存使用率可选，点按即可打开应用</td></tr>
             <tr><td>应用流量排行</td><td>按今天、7天、本月、上月，以及移动数据/Wi-Fi统计。也可按“后台流量”排序</td></tr>
             <tr><td>每月・每日上限提醒</td><td>设置每月流量额度和运营商的结算日（每月1～31日）。用圆环显示使用率，自动计算月底预计用量和每天可用的量。接近上限时提前警告，超出时通知（也可设置每日上限）</td></tr>
-            <tr><td>内存释放</td><td>一键请求Android结束未使用应用的后台处理，并查看释放前后的内存使用率</td></tr>
+            <tr><td>流量预留</td><td>可按日期和容量（GB）预先留出旅行等日子要用的流量。“每天可用的量”会扣除本周期内的预留量后计算（大尺寸小组件的显示也相同）</td></tr>
+            <tr><td>变慢时的检查（设备标签页）</td><td>点击“检查”，会查看发热状态（Android 10及以上）、省电模式、流量节省程序、飞行模式、连接类型、是否已连接互联网和VPN，并提示接下来可以尝试的事。提供打开对应Android设置界面的按钮（更改设置由您自己进行，应用不会更改）</td></tr>
+            <tr><td>咨询卡片</td><td>把机型、Android版本、应用版本、检查结果和备注整理成一段文字。确认内容后，可选择分享或通过邮件发送（不包含流量数据和应用名称，应用也不会自行发送）</td></tr>
+            <tr><td>内存数值・近期未使用的应用</td><td>内存数值仅供参考。点按“近期未使用的应用”列表中的一项，会打开Android设置中该应用的界面（GigaPulse不会停止或删除应用）</td></tr>
             <tr><td>实时网速・30天图表</td><td>显示当前网速，以及过去30天的流量图表</td></tr>
             <tr><td>实时模式（可选）</td><td>在通知中常驻显示当前网速和流量（默认关闭，仅在屏幕亮起时运行）</td></tr>
+            <tr><td>每周报告（可选）</td><td>每周一通知上周的移动数据流量，以及与前一周的对比</td></tr>
             <tr><td>主题与尺寸</td><td>小组件有2x2、4x2、4x4三种尺寸，以及午夜、极光、浅色、玻璃四种主题。应用本身支持深色/浅色</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="app-screenshots">
-        <img src="/assets/img/gigapulse-1-dashboard.webp" alt="GigaPulse 仪表盘界面截图" width="417" height="834" loading="lazy" decoding="async">
-        <img src="/assets/img/gigapulse-2-memory.webp" alt="GigaPulse 内存释放界面截图" width="417" height="834" loading="lazy" decoding="async">
-        <img src="/assets/img/gigapulse-3-cpu-graph.webp" alt="GigaPulse CPU与内存图表界面截图" width="417" height="834" loading="lazy" decoding="async">
-        <img src="/assets/img/gigapulse-4-limits.webp" alt="GigaPulse 流量上限与提醒设置界面截图" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-1-home.webp" alt="GigaPulse 主屏界面（本月流量与流量预留）截图" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-2-set-aside.webp" alt="GigaPulse 流量预留界面截图" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-3-slow-check.webp" alt="GigaPulse 设备标签页“变慢时的检查”界面截图" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-4-consult-card.webp" alt="GigaPulse 咨询卡片界面截图" width="417" height="834" loading="lazy" decoding="async">
       </div>
+
+      <h2>最新更新</h2>
+      <ul>
+        <li><strong>版本1.3.0</strong>：在使用情况访问权限的引导、流量预留卡片（尚未预留时）和PRO界面中，加入了小幅的Sai＆Jino插图。功能和数值的显示没有变化。</li>
+        <li><strong>版本1.2.0</strong>：新增流量预留、变慢时的检查和咨询卡片（设备标签页）。此前与内存相关的按钮和小组件上的闪电按钮已经取消。这是因为Android会自动管理内存，内存现在仅作为数值显示（供参考）。</li>
+      </ul>
 
       <h2>使用流程</h2>
       <p>首次启动时，应用会引导你授予“使用情况访问权限”（统计流量所需的权限）。授权后，把GigaPulse小组件添加到桌面，并设置每月流量额度和运营商的结算日。之后只要看一眼桌面，就能知道今天和本月的流量用量。</p>
 
-      <div class="note-box">流量数据只在设备本地处理，不会向外发送。需要“使用情况访问权限”。在Android 8及以上版本中，部分设备因系统限制无法获取CPU使用率，此时会显示“系统限制”。内存释放是请求Android结束后台进程的功能，效果是暂时的。不具备清理存储空间缓存和垃圾文件的清理功能。GigaPulse仅支持Android。</div>
+      <div class="note-box">流量数据只在设备本地处理，不会向外发送。需要“使用情况访问权限”。在Android 8及以上版本中，部分设备因系统限制无法获取CPU使用率，此时会显示“系统限制”。Android会自动管理内存，并在需要时结束后台应用。GigaPulse只显示内存数值，不具备让设备变快或优化内存的功能。不具备清理存储空间缓存和垃圾文件的清理功能。应用内的角色插图（Sai＆Jino）由AI图像生成制作并经过加工（应用的“设置”中的“关于此应用”也有说明）。GigaPulse仅支持Android。</div>
 
       <h2>常见问题</h2>
       <div class="faq-item">
@@ -202,8 +229,20 @@
         <p>A. 应用流量排行可按今天、7天、本月、上月，以及移动数据/Wi-Fi查看。按“后台流量”排序，更容易找到没在使用却在耗流量的应用。</p>
       </div>
       <div class="faq-item">
-        <h3>Q. 释放内存真的能腾出内存吗？</h3>
-        <p>A. 一键请求Android结束未使用应用的后台处理，可以对比释放前后的内存使用率，但效果是暂时的。</p>
+        <h3>Q. 什么是流量预留？</h3>
+        <p>A. 可以按日期和容量（GB）预先留出旅行等日子要用的流量。“每天可用的量”会扣除本周期内的预留量后计算。</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. 觉得网络变慢时，可以做什么？</h3>
+        <p>A. 在设备标签页点击“检查”，会查看发热状态（Android 10及以上）、省电模式、流量节省程序、飞行模式、连接类型、是否已连接互联网和VPN，并提示接下来可以尝试的事。更改设置由您自己进行，应用不会更改。</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. 咨询卡片会自动发送吗？</h3>
+        <p>A. 不会。应用不会自行发送。它把机型、Android版本、应用版本、检查结果和备注整理成一段文字，确认内容后，可选择分享或通过邮件发送。不包含流量数据和应用名称。</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. 为什么要显示内存数值？</h3>
+        <p>A. 仅供参考。Android会自动管理内存，并在需要时结束后台应用。GigaPulse只显示内存数值，不具备让设备变快或优化内存的功能。</p>
       </div>
       <div class="faq-item">
         <h3>Q. CPU使用率为什么显示“系统限制”？</h3>

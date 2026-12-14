@@ -14,8 +14,8 @@
   gtag('config', 'G-KVFRTBGBBQ');
 </script>
 
-<title>GigaPulse｜データ通信量・CPU・メモリをウィジェットで見える化</title>
-<meta name="description" content="データ通信量・CPU・メモリの使用状況をホーム画面ウィジェットで見える化するAndroidアプリ「GigaPulse」の機能を解説。アプリ別の通信量ランキング、月間上限アラート、ワンタップのメモリ解放に対応しています。">
+<title>GigaPulse：データ通信量・ギガ管理・CPU｜ウィジェットで通信量を見える化</title>
+<meta name="description" content="データ通信量・CPU・メモリの使用状況をホーム画面ウィジェットで見える化するAndroidアプリ「GigaPulse」の機能を解説。アプリ別の通信量ランキング、ギガの取り置き、月間上限アラート、遅いときの点検に対応しています。">
 <link rel="canonical" href="https://yuichi-sato.com/apps/gigapulse/">
 <link rel="stylesheet" href="../../style.css">
 <link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/apps/gigapulse/">
@@ -24,26 +24,27 @@
 <link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/apps/gigapulse/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yuichi-sato.com/apps/gigapulse/">
-<meta property="og:title" content="GigaPulse｜データ通信量・CPU・メモリをウィジェットで見える化">
-<meta property="og:description" content="データ通信量・CPU・メモリの使用状況をホーム画面ウィジェットで見える化するAndroidアプリ「GigaPulse」の機能を解説。アプリ別の通信量ランキング、月間上限アラート、ワンタップのメモリ解放に対応しています。">
+<meta property="og:title" content="GigaPulse：データ通信量・ギガ管理・CPU｜ウィジェットで通信量を見える化">
+<meta property="og:description" content="データ通信量・CPU・メモリの使用状況をホーム画面ウィジェットで見える化するAndroidアプリ「GigaPulse」の機能を解説。アプリ別の通信量ランキング、ギガの取り置き、月間上限アラート、遅いときの点検に対応しています。">
 <meta property="og:site_name" content="佐藤雄一 公式サイト">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image" content="https://yuichi-sato.com/assets/img/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="GigaPulse｜データ通信量・CPU・メモリをウィジェットで見える化">
-<meta name="twitter:description" content="データ通信量・CPU・メモリの使用状況をホーム画面ウィジェットで見える化するAndroidアプリ「GigaPulse」の機能を解説。アプリ別の通信量ランキング、月間上限アラート、ワンタップのメモリ解放に対応しています。">
+<meta name="twitter:title" content="GigaPulse：データ通信量・ギガ管理・CPU｜ウィジェットで通信量を見える化">
+<meta name="twitter:description" content="データ通信量・CPU・メモリの使用状況をホーム画面ウィジェットで見える化するAndroidアプリ「GigaPulse」の機能を解説。アプリ別の通信量ランキング、ギガの取り置き、月間上限アラート、遅いときの点検に対応しています。">
 <meta name="twitter:image" content="https://yuichi-sato.com/assets/img/og-image.png">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "GigaPulse",
+  "name": "GigaPulse：データ通信量・ギガ管理・CPU",
+  "softwareVersion": "1.3.0",
   "url": "https://yuichi-sato.com/apps/gigapulse/",
   "image": "https://yuichi-sato.com/assets/img/gigapulse-icon.png",
-  "description": "データ通信量・CPU・メモリをホーム画面ウィジェットで見える化。アプリ別の通信量ランキング、月間上限アラート、ワンタップのメモリ解放に対応したAndroidアプリ。",
+  "description": "データ通信量・CPU・メモリをホーム画面ウィジェットで表示。アプリ別の通信量ランキング、ギガの取り置き、月間上限アラート、遅いときの点検に対応したAndroidアプリ。",
   "operatingSystem": "Android",
   "applicationCategory": "UtilitiesApplication",
   "publisher": { "@type": "Organization", "@id": "https://yuichi-sato.com/#sign", "name": "SIGN" },
@@ -79,8 +80,23 @@
     },
     {
       "@type": "Question",
-      "name": "メモリ解放で、メモリは空きますか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "ボタン1つで、使っていないアプリのバックグラウンド処理の終了をAndroidに依頼します。実行前後のメモリ使用率を確認できますが、効果は一時的です。" }
+      "name": "ギガの取り置きとは何ですか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "旅行の日などに使う量を、日付と容量(GB)で先に取っておける機能です。「1日あたり使えるのは○○MB」は、この期間の取り置きを差し引いて計算します。" }
+    },
+    {
+      "@type": "Question",
+      "name": "通信が遅いと感じたとき、何ができますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "端末タブの「点検する」で、熱の状態(Android 10以降)・省電力モード・データセーバー・機内モード・接続の種類・インターネットにつながっているか・VPNを確かめ、次に試すことを案内します。設定を変えるのはご自身で、アプリは変えません。" }
+    },
+    {
+      "@type": "Question",
+      "name": "相談用のカードは、自動で送られますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "いいえ。アプリが自分で送ることはありません。機種・Androidの版・アプリの版・点検の結果とメモを1つの文章にまとめ、中身を画面で確かめてから、共有かメールかを選べます。通信量やアプリ名は入りません。" }
+    },
+    {
+      "@type": "Question",
+      "name": "メモリの数値は、何のために表示していますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "参考の表示です。Androidはメモリを自動で管理し、必要なときにバックグラウンドのアプリを終了します。GigaPulseはメモリの数値を表示するだけで、端末を速くしたり、メモリを調整したりする機能はありません。" }
     },
     {
       "@type": "Question",
@@ -139,9 +155,9 @@
     <div class="article-header">
       <p class="breadcrumb"><a href="/">ホーム</a> ＞ <a href="/apps/">アプリ</a> ＞ GigaPulse</p>
       <span class="article-tag">ツール・アプリ</span>
-      <h1>GigaPulse｜データ通信量・CPU・メモリをウィジェットで見える化</h1>
-      <p class="article-meta">更新日：2026年10月18日</p>
-      <p class="article-lead">ギガ、足りていますか？ GigaPulseは、データ通信量(モバイル通信量)・CPU・メモリの使用状況を、ホーム画面のウィジェットで見える化するAndroidアプリです。どのアプリが通信を使っているかも分かり、ギガの使いすぎを防げます。</p>
+      <h1>GigaPulse：データ通信量・ギガ管理・CPU</h1>
+      <p class="article-meta">更新日：2026年12月14日（バージョン1.3.0）</p>
+      <p class="article-lead">ギガ、足りていますか？ GigaPulseは、データ通信量(モバイル通信量)・CPU・メモリの使用状況を、ホーム画面のウィジェットで見える化するAndroidアプリです。どのアプリが通信を使っているかが分かり、旅行の日などに使うギガの取り置きや、通信が遅いと感じたときの点検もできます。</p>
       <p><strong>結論から言うと、ホーム画面を見るだけで今日と今月のギガ数が分かり、上限に近づくと通知で知らせてくれます。</strong></p>
     </div>
 
@@ -150,7 +166,7 @@
       <div class="cta-card reveal">
         <img class="app-icon" src="/assets/img/gigapulse-icon.png" alt="GigaPulse アイコン" width="252" height="252" loading="lazy" decoding="async">
         <h3>GigaPulse</h3>
-        <p>データ通信量・CPU・メモリをホーム画面でひと目で。アプリ別ランキングと上限アラート付き。</p>
+        <p>データ通信量・CPU・メモリをウィジェットで表示。アプリ別の通信量ランキング、ギガの取り置き、上限アラート付き。</p>
         <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.satoyuichi.gigapulse" target="_blank" rel="noopener">📲 無料でダウンロード</a>
       </div>
 
@@ -161,7 +177,8 @@
         <li>どのアプリが通信を使っているのか知りたい方</li>
         <li>ホーム画面で、通信量・CPU・メモリの状況をひと目で確認したい方</li>
         <li>月末の通信量の見込みや、1日あたりに使える量を知りたい方</li>
-        <li>ワンタップで、バックグラウンドのアプリを整理したい方</li>
+        <li>旅行の日などに使うギガを、先に取っておきたい方</li>
+        <li>通信が遅いと感じたとき、熱・省電力モード・接続などの状態を確かめたい方</li>
       </ul>
 
       <h2>主な機能</h2>
@@ -169,28 +186,38 @@
         <table>
           <thead><tr><th>機能</th><th>できること</th></tr></thead>
           <tbody>
-            <tr><td>ホーム画面ウィジェット</td><td>今日のデータ通信量と今月のギガ数を常に表示。CPU・メモリの使用率も選んで表示でき、タップでアプリを起動、⚡ボタンでメモリ解放</td></tr>
+            <tr><td>ホーム画面ウィジェット</td><td>今日のデータ通信量と今月のギガ数を常に表示。CPU・メモリの使用率も選んで表示でき、タップでアプリを起動</td></tr>
             <tr><td>アプリ別の通信量ランキング</td><td>今日・7日間・今月・先月、モバイル/Wi-Fiで集計。「バックグラウンド通信」順にも並べ替え可能</td></tr>
             <tr><td>月間・日次の上限アラート</td><td>月間データ容量とキャリアの締め日(毎月1〜31日)を設定。使用率をリングで表示し、月末の見込みと1日あたりの目安を自動計算。上限に近づくと事前警告、超えると通知(1日の上限も設定可能)</td></tr>
-            <tr><td>メモリ解放</td><td>ボタン1つで、使っていないアプリのバックグラウンド処理の終了をAndroidに依頼。実行前後のメモリ使用率を確認</td></tr>
+            <tr><td>ギガの取り置き</td><td>旅行の日などに使う量を、日付と容量(GB)で先に取っておけます。「1日あたり使えるのは○○MB」は、この期間の取り置きを差し引いて計算します(大きいウィジェットの表示も同じ)</td></tr>
+            <tr><td>遅いときの点検(端末タブ)</td><td>「点検する」で、熱の状態(Android 10以降)・省電力モード・データセーバー・機内モード・接続の種類・インターネットにつながっているか・VPNを確かめ、次に試すことを案内。Androidの設定の画面を開くボタンがあります(設定を変えるのはご自身で、アプリは変えません)</td></tr>
+            <tr><td>相談用のカード</td><td>機種・Androidの版・アプリの版・点検の結果とメモを1つの文章にまとめます。中身を画面で確かめてから、共有かメールかを選べます(通信量やアプリ名は入りません。アプリが自分で送ることはありません)</td></tr>
+            <tr><td>メモリの数値・しばらく使っていないアプリ</td><td>メモリの数値は参考の表示です。しばらく使っていないアプリの一覧の行をタップすると、Androidの設定のそのアプリの画面が開きます(GigaPulseがアプリを止めたり消したりすることはありません)</td></tr>
             <tr><td>リアルタイム速度・30日グラフ</td><td>現在の通信速度と、過去30日の通信量のグラフ</td></tr>
             <tr><td>ライブモード(任意)</td><td>通知に現在の通信速度と通信量を常時表示(初期設定はオフ。画面オンのときだけ動作)</td></tr>
+            <tr><td>週間レポート(任意)</td><td>毎週月曜に、先週のモバイル通信量と前の週との比較を通知</td></tr>
             <tr><td>テーマ・サイズ</td><td>ウィジェットは2x2・4x2・4x4の3サイズ、ミッドナイト・オーロラ・ライト・ガラスの4テーマ。アプリ本体はダーク/ライト対応</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="app-screenshots">
-        <img src="/assets/img/gigapulse-1-dashboard.webp" alt="GigaPulse ダッシュボード画面のスクリーンショット" width="417" height="834" loading="lazy" decoding="async">
-        <img src="/assets/img/gigapulse-2-memory.webp" alt="GigaPulse メモリ解放画面のスクリーンショット" width="417" height="834" loading="lazy" decoding="async">
-        <img src="/assets/img/gigapulse-3-cpu-graph.webp" alt="GigaPulse CPU・メモリのグラフ画面のスクリーンショット" width="417" height="834" loading="lazy" decoding="async">
-        <img src="/assets/img/gigapulse-4-limits.webp" alt="GigaPulse 通信量の上限・アラート設定画面のスクリーンショット" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-1-home.webp" alt="GigaPulse ホーム画面（今月の通信量とギガの取り置き）のスクリーンショット" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-2-set-aside.webp" alt="GigaPulse ギガの取り置きの画面のスクリーンショット" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-3-slow-check.webp" alt="GigaPulse 端末タブの遅いときの点検の画面のスクリーンショット" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-4-consult-card.webp" alt="GigaPulse 相談用のカードの画面のスクリーンショット" width="417" height="834" loading="lazy" decoding="async">
       </div>
+
+      <h2>最新の更新</h2>
+      <ul>
+        <li><strong>バージョン1.3.0</strong>：サイ＆ジーノの絵を、使用状況へのアクセスの案内、ギガの取り置きのカード(取り置きがまだないとき)、PROの画面に小さく入れました。機能や数値の表示は変わりません。</li>
+        <li><strong>バージョン1.2.0</strong>：ギガの取り置き、遅いときの点検、相談用のカード(端末タブ)を追加しました。以前あったメモリに関するボタンとウィジェットの⚡ボタンはなくしました。メモリはAndroidが自動で管理しているためで、メモリは数値の表示(参考)だけです。</li>
+      </ul>
 
       <h2>使い方の流れ</h2>
       <p>はじめて起動すると、「使用状況へのアクセス」の許可を案内します(通信量の集計に必要な権限です)。許可したら、ホーム画面にGigaPulseのウィジェットを追加し、月間のデータ容量とキャリアの締め日を設定します。あとはホーム画面を見るだけで、今日と今月のギガ数が分かります。</p>
 
-      <div class="note-box">通信量は端末内でのみ処理し、外部へ送信しません。使用状況へのアクセス権限が必要です。Android 8以降は、OSの制限でCPU使用率を取得できない端末があり、その場合は「OS制限」と表示します。メモリ解放はAndroidにバックグラウンドプロセスの終了を依頼する機能で、効果は一時的です。ストレージのキャッシュやゴミファイルを削除するクリーナー機能はありません。GigaPulseはAndroid専用アプリです。</div>
+      <div class="note-box">通信量は端末内でのみ処理し、外部へ送信しません。使用状況へのアクセス権限が必要です。Android 8以降は、OSの制限でCPU使用率を取得できない端末があり、その場合は「OS制限」と表示します。Androidはメモリを自動で管理し、必要なときにバックグラウンドのアプリを終了します。GigaPulseはメモリの数値を表示するだけで、端末を速くしたり、メモリを調整したりする機能はありません。ストレージのキャッシュやゴミファイルを削除するクリーナー機能はありません。アプリの中のキャラクターの絵(サイ＆ジーノ)は、AIの画像生成で作り、加工したものです(アプリの「設定」の「このアプリについて」にも記載しています)。GigaPulseはAndroid専用アプリです。</div>
 
       <h2>よくある質問</h2>
       <div class="faq-item">
@@ -202,8 +229,20 @@
         <p>A. アプリ別の通信量ランキングで、今日・7日間・今月・先月、モバイル/Wi-Fi別に確認できます。「バックグラウンド通信」順に並べると、使っていないのに通信しているアプリを見つけやすくなります。</p>
       </div>
       <div class="faq-item">
-        <h3>Q. メモリ解放で、メモリは空きますか？</h3>
-        <p>A. ボタン1つで、使っていないアプリのバックグラウンド処理の終了をAndroidに依頼します。実行前後のメモリ使用率を確認できますが、効果は一時的です。</p>
+        <h3>Q. ギガの取り置きとは何ですか？</h3>
+        <p>A. 旅行の日などに使う量を、日付と容量(GB)で先に取っておける機能です。「1日あたり使えるのは○○MB」は、この期間の取り置きを差し引いて計算します。</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. 通信が遅いと感じたとき、何ができますか？</h3>
+        <p>A. 端末タブの「点検する」で、熱の状態(Android 10以降)・省電力モード・データセーバー・機内モード・接続の種類・インターネットにつながっているか・VPNを確かめ、次に試すことを案内します。設定を変えるのはご自身で、アプリは変えません。</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. 相談用のカードは、自動で送られますか？</h3>
+        <p>A. いいえ。アプリが自分で送ることはありません。機種・Androidの版・アプリの版・点検の結果とメモを1つの文章にまとめ、中身を画面で確かめてから、共有かメールかを選べます。通信量やアプリ名は入りません。</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. メモリの数値は、何のために表示していますか？</h3>
+        <p>A. 参考の表示です。Androidはメモリを自動で管理し、必要なときにバックグラウンドのアプリを終了します。GigaPulseはメモリの数値を表示するだけで、端末を速くしたり、メモリを調整したりする機能はありません。</p>
       </div>
       <div class="faq-item">
         <h3>Q. CPU使用率が「OS制限」と表示されるのはなぜですか？</h3>

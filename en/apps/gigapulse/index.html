@@ -14,8 +14,8 @@
   gtag('config', 'G-KVFRTBGBBQ');
 </script>
 
-<title>GigaPulse | Data Usage, CPU and Memory Widget</title>
-<meta name="description" content="GigaPulse shows mobile data, CPU and memory usage on a home-screen widget, with per-app data ranking, limit alerts and one-tap memory release.">
+<title>GigaPulse: Data Usage Monitor | Mobile Data, CPU and Memory Widget</title>
+<meta name="description" content="GigaPulse shows mobile data, CPU and memory usage on a home-screen widget, with per-app data ranking, data set-aside for trips, limit alerts and a slowness check.">
 <link rel="canonical" href="https://yuichi-sato.com/en/apps/gigapulse/">
 <link rel="stylesheet" href="../../../style.css">
 <link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/apps/gigapulse/">
@@ -24,26 +24,27 @@
 <link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/apps/gigapulse/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yuichi-sato.com/en/apps/gigapulse/">
-<meta property="og:title" content="GigaPulse | Data Usage, CPU and Memory Widget">
-<meta property="og:description" content="GigaPulse shows mobile data, CPU and memory usage on a home-screen widget, with per-app data ranking, limit alerts and one-tap memory release.">
+<meta property="og:title" content="GigaPulse: Data Usage Monitor | Mobile Data, CPU and Memory Widget">
+<meta property="og:description" content="GigaPulse shows mobile data, CPU and memory usage on a home-screen widget, with per-app data ranking, data set-aside for trips, limit alerts and a slowness check.">
 <meta property="og:site_name" content="Yuichi Sato">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://yuichi-sato.com/assets/img/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="GigaPulse | Data Usage, CPU and Memory Widget">
-<meta name="twitter:description" content="GigaPulse shows mobile data, CPU and memory usage on a home-screen widget, with per-app data ranking, limit alerts and one-tap memory release.">
+<meta name="twitter:title" content="GigaPulse: Data Usage Monitor | Mobile Data, CPU and Memory Widget">
+<meta name="twitter:description" content="GigaPulse shows mobile data, CPU and memory usage on a home-screen widget, with per-app data ranking, data set-aside for trips, limit alerts and a slowness check.">
 <meta name="twitter:image" content="https://yuichi-sato.com/assets/img/og-image.png">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "GigaPulse",
+  "name": "GigaPulse: Data Usage Monitor",
+  "softwareVersion": "1.3.0",
   "url": "https://yuichi-sato.com/en/apps/gigapulse/",
   "image": "https://yuichi-sato.com/assets/img/gigapulse-icon.png",
-  "description": "An Android app that shows mobile data, CPU and memory usage on a home-screen widget, with per-app data ranking, usage-limit alerts and one-tap memory release.",
+  "description": "An Android app that shows mobile data, CPU and memory usage on a home-screen widget, with per-app data ranking, data set-aside, usage-limit alerts and a slowness check.",
   "operatingSystem": "Android",
   "applicationCategory": "UtilitiesApplication",
   "publisher": { "@type": "Organization", "@id": "https://yuichi-sato.com/#sign", "name": "SIGN" },
@@ -79,8 +80,23 @@
     },
     {
       "@type": "Question",
-      "name": "Does memory release really free up memory?",
-      "acceptedAnswer": { "@type": "Answer", "text": "One tap asks Android to end background processes of apps you are not using. You can compare memory usage before and after, but the effect is temporary." }
+      "name": "What is \"Data set aside\"?",
+      "acceptedAnswer": { "@type": "Answer", "text": "You can set aside data for a date, in GB, such as a trip. The \"how much per day is left\" figure takes the amounts set aside in this cycle into account." }
+    },
+    {
+      "@type": "Question",
+      "name": "What can I do when my connection feels slow?",
+      "acceptedAnswer": { "@type": "Answer", "text": "\"Check now\" on the Device tab looks at heat (Android 10+), battery saver, Data Saver, airplane mode, connection type, whether you are connected to the internet, and VPN, then suggests what to try next. You change the settings yourself; GigaPulse does not." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the consultation card sent automatically?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. The app never sends it by itself. It puts your device model, Android version, app version, the check results and your note into one text; you see the whole text first, then choose to share it or e-mail it. Data usage figures and app names are not included." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are memory figures shown?",
+      "acceptedAnswer": { "@type": "Answer", "text": "They are for reference. Android manages memory by itself and ends background apps when memory is needed. GigaPulse only shows memory figures: it cannot make your device faster or optimise its memory." }
     },
     {
       "@type": "Question",
@@ -139,9 +155,9 @@
     <div class="article-header">
       <p class="breadcrumb"><a href="/en/">Home</a> &gt; <a href="/en/apps/">Apps</a> &gt; GigaPulse</p>
       <span class="article-tag">Tools &amp; Apps</span>
-      <h1>GigaPulse | Data Usage, CPU and Memory Widget</h1>
-      <p class="article-meta">Updated: October 18, 2026</p>
-      <p class="article-lead">Running low on data? GigaPulse is an Android app that puts your mobile data, CPU and memory usage right on your home screen in a widget. It also shows which apps are using data, so you can avoid going over your limit.</p>
+      <h1>GigaPulse: Data Usage Monitor</h1>
+      <p class="article-meta">Updated: December 14, 2026 (version 1.3.0)</p>
+      <p class="article-lead">Running low on data? GigaPulse is an Android app that puts your mobile data, CPU and memory usage right on your home screen in a widget. It also shows which apps are using data, lets you set data aside for a day such as a trip, and can run a check when your connection feels slow.</p>
       <p><strong>In short, a glance at your home screen tells you today's and this month's data usage, and you get a notification as you approach your limit.</strong></p>
     </div>
 
@@ -150,7 +166,7 @@
       <div class="cta-card reveal">
         <img class="app-icon" src="/assets/img/gigapulse-icon.png" alt="GigaPulse icon" width="252" height="252" loading="lazy" decoding="async">
         <h3>GigaPulse</h3>
-        <p>Mobile data, CPU and memory at a glance on your home screen, with a per-app ranking and limit alerts.</p>
+        <p>Data usage, CPU and memory on a widget. Per-app ranking, data set-aside and limit alerts.</p>
         <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.satoyuichi.gigapulse" target="_blank" rel="noopener">📲 Free Download</a>
       </div>
 
@@ -161,7 +177,8 @@
         <li>Want to know which apps are using data</li>
         <li>Want mobile data, CPU and memory visible at a glance on the home screen</li>
         <li>Want a month-end forecast and a per-day allowance</li>
-        <li>Want to tidy up background apps with one tap</li>
+        <li>Want to set data aside in advance for a day such as a trip</li>
+        <li>Want to check heat, battery saver, connection type and similar states when the connection feels slow</li>
       </ul>
 
       <h2>Key features</h2>
@@ -169,28 +186,38 @@
         <table>
           <thead><tr><th>Feature</th><th>What it does</th></tr></thead>
           <tbody>
-            <tr><td>Home-screen widget</td><td>Always shows today's data and this month's data. CPU and memory usage are optional. Tap to open the app, tap the lightning button to free up memory</td></tr>
+            <tr><td>Home-screen widget</td><td>Always shows today's data and this month's data. CPU and memory usage are optional. Tap to open the app</td></tr>
             <tr><td>Per-app data ranking</td><td>Today / 7 days / this month / last month, mobile or Wi-Fi. Can also be sorted by background data</td></tr>
             <tr><td>Monthly and daily limit alerts</td><td>Set your monthly allowance and your carrier's billing day (1st-31st). Usage is shown as a ring, with an automatic month-end forecast and a per-day allowance. Early-warning and limit alerts, plus an optional daily limit</td></tr>
-            <tr><td>Memory release</td><td>One tap asks Android to end background processes of apps you are not using. See memory usage before and after</td></tr>
+            <tr><td>Data set aside</td><td>Set aside data for a date (in GB), such as a trip. The per-day budget takes the amounts set aside in this cycle into account (on the large widget too)</td></tr>
+            <tr><td>Slowness check (Device tab)</td><td>"Check now" looks at heat (Android 10+), battery saver, Data Saver, airplane mode, connection type, whether you are connected to the internet, and VPN, then suggests what to try next, with buttons that open the matching Android settings (you change the settings yourself; GigaPulse does not)</td></tr>
+            <tr><td>Consultation card</td><td>Puts your device model, Android version, app version, the check results and your note into one text. You see the whole text first, then choose to share it or e-mail it. Data usage figures and app names are not included, and the app never sends it by itself</td></tr>
+            <tr><td>Memory figures and apps not used for a while</td><td>Memory figures are shown for reference. Tap an app in the list of apps you have not used for a while to open its page in Android's settings (GigaPulse does not stop or remove apps)</td></tr>
             <tr><td>Real-time speed and 30-day chart</td><td>Current speed and a chart of the last 30 days of data usage</td></tr>
             <tr><td>Live mode (optional)</td><td>Shows current speed and usage in a persistent notification (off by default; works only while the screen is on)</td></tr>
+            <tr><td>Weekly report (optional)</td><td>Every Monday, last week's mobile data compared with the week before</td></tr>
             <tr><td>Themes and sizes</td><td>Widget in 2x2, 4x2 and 4x4 sizes and four themes: Midnight, Aurora, Light and Glass. The app itself supports dark and light</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="app-screenshots">
-        <img src="/assets/img/gigapulse-1-dashboard.webp" alt="GigaPulse dashboard screenshot" width="417" height="834" loading="lazy" decoding="async">
-        <img src="/assets/img/gigapulse-2-memory.webp" alt="GigaPulse memory release screenshot" width="417" height="834" loading="lazy" decoding="async">
-        <img src="/assets/img/gigapulse-3-cpu-graph.webp" alt="GigaPulse CPU and memory graph screenshot" width="417" height="834" loading="lazy" decoding="async">
-        <img src="/assets/img/gigapulse-4-limits.webp" alt="GigaPulse data limit and alert settings screenshot" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-en-1-home.webp" alt="GigaPulse home screen screenshot (monthly data usage and data set aside)" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-en-2-set-aside.webp" alt="GigaPulse data set-aside screen screenshot" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-en-3-slow-check.webp" alt="GigaPulse Device tab slowness check screenshot" width="417" height="834" loading="lazy" decoding="async">
+        <img src="/assets/img/gigapulse-130-en-4-consult-card.webp" alt="GigaPulse consultation card screenshot" width="417" height="834" loading="lazy" decoding="async">
       </div>
+
+      <h2>Latest updates</h2>
+      <ul>
+        <li><strong>Version 1.3.0:</strong> Added small Sai &amp; Jino art to the usage access guide, the "Data set aside" card (when nothing is set aside yet) and the PRO screen. Features and figures are unchanged.</li>
+        <li><strong>Version 1.2.0:</strong> Added data set-aside, a slowness check and a consultation card (Device tab). The earlier memory button and the widget's lightning button were removed, because Android manages memory by itself; memory is now shown as figures for reference only.</li>
+      </ul>
 
       <h2>How it works</h2>
       <p>On first launch the app guides you to grant "Usage access," the permission needed to count data usage. Then add the GigaPulse widget to your home screen and set your monthly data allowance and your carrier's billing day. After that, a glance at the home screen shows today's and this month's data usage.</p>
 
-      <div class="note-box">Your data usage is processed only on your device and is not sent out. The "Usage access" permission is required. On Android 8 and later, some devices block CPU usage for apps; GigaPulse then shows "OS limit." Memory release asks Android to end background processes, and its effect is temporary. GigaPulse is not a storage cleaner: it does not delete cache or junk files. GigaPulse is an Android-only app.</div>
+      <div class="note-box">Your data usage is processed only on your device and is not sent out. The "Usage access" permission is required. On Android 8 and later, some devices block CPU usage for apps; GigaPulse then shows "OS limit." Android manages memory by itself and ends background apps when memory is needed. GigaPulse only shows memory figures: it cannot make your device faster or optimise its memory. GigaPulse is not a storage cleaner: it does not delete cache or junk files. The Sai &amp; Jino character art inside the app was made with AI image generation and then edited (this is also noted under Settings &gt; About in the app). GigaPulse is an Android-only app.</div>
 
       <h2>FAQ</h2>
       <div class="faq-item">
@@ -202,8 +229,20 @@
         <p>A. The per-app ranking covers today, 7 days, this month and last month, for mobile or Wi-Fi. Sorting by background data makes it easier to find apps using data when you are not.</p>
       </div>
       <div class="faq-item">
-        <h3>Q. Does memory release really free up memory?</h3>
-        <p>A. One tap asks Android to end background processes of apps you are not using. You can compare memory usage before and after, but the effect is temporary.</p>
+        <h3>Q. What is "Data set aside"?</h3>
+        <p>A. You can set aside data for a date, in GB, such as a trip. The "how much per day is left" figure takes the amounts set aside in this cycle into account.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. What can I do when my connection feels slow?</h3>
+        <p>A. "Check now" on the Device tab looks at heat (Android 10+), battery saver, Data Saver, airplane mode, connection type, whether you are connected to the internet, and VPN, then suggests what to try next. You change the settings yourself; GigaPulse does not.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. Is the consultation card sent automatically?</h3>
+        <p>A. No. The app never sends it by itself. It puts your device model, Android version, app version, the check results and your note into one text; you see the whole text first, then choose to share it or e-mail it. Data usage figures and app names are not included.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. Why are memory figures shown?</h3>
+        <p>A. They are for reference. Android manages memory by itself and ends background apps when memory is needed. GigaPulse only shows memory figures: it cannot make your device faster or optimise its memory.</p>
       </div>
       <div class="faq-item">
         <h3>Q. Why does CPU usage show “OS limit”?</h3>
