@@ -90,7 +90,6 @@ def static_check(entries):
         """live の URL なら None。公開待ちか台帳に無い URL なら、その理由。"""
         if k is None or k in live_keys or (k[0] == "garmin" and k not in pending_keys):
             # Garmin は台帳に入れた製品だけを見る(既存の Garmin 製品のリンクは対象外)
-            
             return None  # ストアの開発者のページなど、アプリのページではない URL は見ない
         if k in pending_keys:
             e = pending_keys[k]
