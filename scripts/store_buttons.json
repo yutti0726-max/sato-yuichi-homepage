@@ -19,7 +19,7 @@
     {"slug": "readshot", "name": "Readshot", "store": "appstore", "state": "pending", "url": "https://apps.apple.com/jp/app/id6829206332"},
     {"slug": "mimamori-map", "name": "いまどこシェア", "store": "appstore", "state": "pending", "url": "https://apps.apple.com/jp/app/id6829206408"},
 
-    {"slug": "totonou", "name": "ととのう(Totonou)", "store": "garmin", "state": "pending", "url": null},
-    {"slug": "totonou-pro", "name": "ととのう Pro(Totonou Pro)", "store": "garmin", "state": "pending", "url": null}
+    {"slug": "totonou", "name": "ととのう(Totonou)", "store": "garmin", "state": "live", "url": "https://apps.garmin.com/apps/996a046a-99c4-44c4-8937-0f7b13960449"},
+    {"slug": "totonou-pro", "name": "ととのう Pro(Totonou Pro)", "store": "garmin", "state": "live", "url": "https://apps.garmin.com/apps/cf5848a2-8a3b-4fd1-95b9-af7510efa77e"}
   ]
 }

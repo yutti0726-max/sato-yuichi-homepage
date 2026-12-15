@@ -36,7 +36,7 @@ PENDING_WORDS = re.compile(
     r"近日公開|公開準備中|準備中|公開の準備|Coming soon|in preparation|being prepared|preparing for release"
     r"|即将|准备|準備|尚未上架", re.I)
 # ストアの URL(href・JSON-LD・本文・llms.txt のどこにあっても拾う)
-STORE_URL = re.compile(r"https?://(?:play\.google\.com|apps\.apple\.com|apps\.microsoft\.com)/[^\s\"'<>)\]]+")
+STORE_URL = re.compile(r"https?://(?:play\.google\.com|apps\.apple\.com|apps\.microsoft\.com|apps\.garmin\.com)/[^\s\"'<>)\]]+")
 STORE_NAMES = {"play": "Google Play", "appstore": "App Store", "msstore": "Microsoft Store", "garmin": "Garmin Connect IQ"}
 
 
@@ -53,6 +53,9 @@ def store_key(url):
     m = re.search(r"apps\.microsoft\.com/(?:[a-z-]+/)?detail/([0-9A-Za-z]{12})", url)
     if m:
         return ("msstore", m.group(1).lower())
+    m = re.search(r"apps\.garmin\.com/(?:[A-Za-z-]+/)?apps/([0-9a-f-]{36})", url)
+    if m:
+        return ("garmin", m.group(1))
     return None
 
 
@@ -85,7 +88,9 @@ def static_check(entries):
 
     def url_problem(k):
         """live の URL なら None。公開待ちか台帳に無い URL なら、その理由。"""
-        if k is None or k in live_keys:
+        if k is None or k in live_keys or (k[0] == "garmin" and k not in pending_keys):
+            # Garmin は台帳に入れた製品だけを見る(既存の Garmin 製品のリンクは対象外)
+            
             return None  # ストアの開発者のページなど、アプリのページではない URL は見ない
         if k in pending_keys:
             e = pending_keys[k]
@@ -133,7 +138,10 @@ def static_check(entries):
         if e["state"] != "live":
             continue
         for lang in LANGS:
-            p = ROOT / f"{lang}apps/{e['slug']}/index.html"
+            if e["store"] == "garmin":  # Garmin のアプリは garmin/<名前>/ にある(Pro 版は無料版と同じページ)
+                p = ROOT / f"{lang}garmin/{e['slug'].removesuffix('-pro')}/index.html"
+            else:
+                p = ROOT / f"{lang}apps/{e['slug']}/index.html"
             if not p.exists():
                 errors.append(f"{rel(p)}: 紹介ページが無い")
                 continue
