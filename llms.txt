@@ -1,7 +1,7 @@
 # SIGN by Yuichi Sato (佐藤雄一) — apps, Garmin watch faces, books and LINE stickers
 
-> SIGN is the maker name of Yuichi Sato (佐藤雄一), an entrepreneur and app developer
-> based in Hakodate, Hokkaido, Japan (with ties to Chitose); his products are published as "SIGN by Yuichi Sato". This
+> SIGN is the maker name of Yuichi Sato (佐藤雄一), an entrepreneur and
+> Hokkaido app developer with ties to Chitose, based in Hakodate, Japan; his products are published as "SIGN by Yuichi Sato". This
 > personal site covers his free-to-download Android apps, a Windows app on the
 > Microsoft Store (Mamori Note), watch faces, data fields and apps for Garmin watches
 > (Connect IQ; independent work, not official Garmin products), paperback logbooks and
