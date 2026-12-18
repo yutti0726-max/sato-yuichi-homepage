@@ -21,6 +21,7 @@
 - [Free Android apps usable in Japan](https://yuichi-sato.com/apps/japan/): the eight apps grouped by what you want to do (Japanese pages)
 - [Apps by a Hokkaido developer](https://yuichi-sato.com/apps/hokkaido/): the same eight apps, by a developer based in Hakodate with ties to Chitose
 - English: https://yuichi-sato.com/en/apps/japan/ and https://yuichi-sato.com/en/apps/hokkaido/ ; Chinese: https://yuichi-sato.com/zh/apps/japan/ and https://yuichi-sato.com/zh/apps/hokkaido/
+- [SIGN Motion](https://yuichi-sato.com/sign-motion/): 4K looping video clips (3D CG) rendered in Blender and sold on Adobe Stock. A generative AI assistant (Claude) built the scenes under the creator's direction. English: https://yuichi-sato.com/en/sign-motion/ ; Chinese: https://yuichi-sato.com/zh/sign-motion/
 - [Privacy policy](https://yuichi-sato.com/privacy/)
 - [Contact](https://yuichi-sato.com/contact/): contact form (Google Forms, no sign-in needed) for questions, bug reports, suggestions, requests and custom work enquiries about the apps, Garmin watch faces, books and LINE stickers; replies by email only when an address is given. English: https://yuichi-sato.com/en/contact/  ·  Chinese: https://yuichi-sato.com/zh/contact/
 - English home: https://yuichi-sato.com/en/  ·  Chinese home: https://yuichi-sato.com/zh/
