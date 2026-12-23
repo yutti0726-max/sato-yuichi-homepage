@@ -1,16 +1,25 @@
-/* トップページのオープニング動画。最初に開いた1回だけ流し、最後にロゴを .hero-logo の位置へ重ねる。
+/* トップページのオープニング動画。HP を開くたびに流し、最後にロゴを .hero-logo の位置へ重ねる。
    <body> の直後で読み込む。流さない場合や途中で失敗した場合は、いつもどおりページを出す。
    確かめるとき: URL に ?intro=1 を付けると、設定にかかわらず何度でも流れ、?intro=0 で流れない。 */
 (function () {
   'use strict';
-  var KEY = 'signIntroSeen', d = document, root = d.documentElement, q = location.search;
+  var d = document, root = d.documentElement, q = location.search;
   var force = /[?&]intro=1(&|$)/.test(q);
-  function seen() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return true; } }
-  function mark() { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+  // HP の中のほかのページから来たとき(言語の切り替えも)と、「戻る」「進む」で来たとき
+  function inside() {
+    var n = performance.getEntriesByType && performance.getEntriesByType('navigation')[0], t = n ? n.type : '';
+    function own(u) { return !!u && u.indexOf(location.origin + '/') === 0; }
+    if (t === 'reload') return false;
+    if (t !== 'back_forward') return own(d.referrer);
+    // ブラウザを閉じて開き直したタブも back_forward になる。前のページが HP の中と分かるときだけ「戻る」とみなす
+    var a = window.navigation && window.navigation.activation, f = a && a.from;
+    return !!f && own(f.url);
+  }
   var c = navigator.connection || {};
   if (/[?&]intro=0(&|$)/.test(q) || !root.animate || !window.matchMedia) return;
-  // 「動きを減らす」の設定の人、2回目以降、# つきの URL、通信を節約している人には流さない
-  if (!force && (matchMedia('(prefers-reduced-motion: reduce)').matches || seen() || location.hash || c.saveData || /2g|3g/.test(c.effectiveType || ''))) return;
+  // 「動きを減らす」の設定の人、HP の中の移動、# つきの URL、通信を節約している人には流さない
+  // (3g は、速いスマホの回線でもそう判定されることがあるので外さない。遅いときは quick() でつなぐ)
+  if (!force && (matchMedia('(prefers-reduced-motion: reduce)').matches || inside() || location.hash || c.saveData || /2g/.test(c.effectiveType || ''))) return;
 
   var me = d.currentScript ? d.currentScript.src : '/assets/intro/intro.js';
   var base = me.replace(/[^\/]*$/, '');
@@ -42,7 +51,7 @@
   v.muted = true; v.defaultMuted = true; v.playsInline = true; v.preload = 'auto'; v.tabIndex = -1;
   v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.disableRemotePlayback = true;
   v.poster = base + V.n + '-poster.jpg'; v.src = base + V.n + '.mp4';
-  var logo = d.createElement('img'); logo.alt = ''; logo.src = base + 'sign-logo.webp'; logo.width = LOGO.w; logo.height = LOGO.h;
+  var logo = d.createElement('img'); logo.alt = ''; logo.fetchPriority = 'high'; logo.src = base + 'sign-logo.webp'; logo.width = LOGO.w; logo.height = LOGO.h;
   var btn = d.createElement('button'); btn.type = 'button'; btn.textContent = label;
   box.appendChild(bg); box.appendChild(v); box.appendChild(logo); box.appendChild(btn);
   d.body.appendChild(box);
@@ -102,19 +111,21 @@
     });
     setTimeout(function () { if (state !== 'done') { state = 'done'; clean(); } }, 2500);
   }
-  // 動画が始まらないとき: 紺から白へ変えながらロゴを出し、そのままページのロゴへ重ねる
-  function quick() {
-    if (state !== 'wait') return;
+  // 動画が始まらないとき・はじめのほうで止まったとき: 紺から白へ変えながらロゴを出し、そのままページのロゴへ重ねる
+  var short = false;
+  function quick(stalled) {
+    if (state !== 'wait' && !(stalled === true && state === 'play' && !short)) return;
     if (!d.querySelector('.hero-logo') || !logo.complete || !logo.naturalWidth) { leave(); return; }
     timers.forEach(clearTimeout); timers = [];
-    state = 'play'; v.pause(); v.style.display = 'none'; btn.style.display = 'none'; place();
+    v.pause();
+    if (state === 'wait') v.style.display = 'none'; else v.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 200, fill: 'forwards' });
+    state = 'play'; short = true; btn.style.display = 'none'; place();
     bg.animate([{ backgroundColor: '#0b1630' }, { backgroundColor: '#fafaf8' }], { duration: 320, easing: 'ease-out', fill: 'forwards' });
     logo.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 320, easing: 'ease-in' });
     later(land, 340);
   }
   function start() {
     if (state !== 'wait') return;
-    mark();
     // 2秒で始まらなければ、ページを出す。ページの組み立てで時計が止まっていたときは、1秒だけ余分に待つ
     var t0 = performance.now();
     later(function () { if (performance.now() - t0 > 2500) later(quick, 1000); else quick(); }, 2000);
@@ -125,8 +136,14 @@
     state = 'play'; later(function () { if (state === 'play') leave(); }, 6500);   // 始まってから長すぎるときの見張り
   });
   v.addEventListener('ended', land);
-  v.addEventListener('error', function () { if (state === 'wait') quick(); else if (state === 'play' && v.style.display !== 'none') leave(); });
-  v.addEventListener('waiting', function () { var at = v.currentTime; later(function () { if (state === 'play' && v.style.display !== 'none' && v.currentTime === at) leave(); }, 900); });
+  v.addEventListener('error', function () { if (state === 'wait') quick(); else if (state === 'play' && !short) leave(); });
+  v.addEventListener('waiting', function () {
+    var at = v.currentTime;
+    later(function () {
+      if (state !== 'play' || short || v.currentTime !== at) return;
+      if (at < 2) quick(true); else leave();   // 白く変わる途中で止まったら、そのままページを出す
+    }, 900);
+  });
   box.addEventListener('click', leave);
   ['wheel', 'touchmove', 'keydown'].forEach(function (n) { addEventListener(n, onUser, { passive: true }); });
   function turned() { if ((state === 'play' || state === 'wait') && (innerHeight > innerWidth) !== tall) leave(); }
