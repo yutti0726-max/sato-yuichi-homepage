@@ -99,19 +99,19 @@
         </table>
       </div>
       <ul>
-        <li>The App does not collect information for advertising or usage analytics, and it contains no advertising or analytics SDKs.</li>
+        <li>The App does not collect information for advertising, and it contains no advertising or analytics SDKs. To run and improve the service, our server counts, from information we already hold and across the whole service including the Android version, the number of sign-ups, invitations and connections each week (including how many people connected with someone within 7 days of signing up), and the number of people sharing, Pro users, places and notifications sent each day. We record only the totals, and nothing that shows whose they are.</li>
         <li>The App does not access your contacts, photos or microphone. The camera is used only when you press "Scan QR code", to read the QR code of an invite code. The scan happens on your iPhone, and the image is neither saved nor sent.</li>
         <li>The App on iPhone does not receive push notifications. New messages are shown while the App is open. (If the other person uses Android, they do receive a notification; see section 2.)</li>
       </ul>
 
       <h2>2. Where information is stored, and third parties</h2>
       <ul>
-        <li>Everything except the information stored on your iPhone is stored and processed by Google Firebase (Authentication and Cloud Firestore). Google acts as a service provider processing information on our instructions. Data location: Cloud Firestore: Tokyo (asia-northeast1). The App uses the same system as the Android version of "Imadoko Share", so you can also connect with people who use the Android version.</li>
+        <li>Everything except the information stored on your iPhone is stored and processed by Google Firebase (Authentication, Cloud Firestore, Cloud Functions and Cloud Messaging). Google acts as a service provider processing information on our instructions. Data location: Cloud Firestore: Tokyo (asia-northeast1). The App uses the same system as the Android version of "Imadoko Share", so you can also connect with people who use the Android version.</li>
         <li>To help prevent abuse, the App uses Firebase App Check with Apple's DeviceCheck. Apple's system confirms that a request comes from the genuine App, and the App attaches the resulting token to its requests to Firebase. We do not send your location or messages for this purpose.</li>
         <li>Your location is obtained through your iPhone's Location Services (Apple's Core Location).</li>
         <li>Maps are displayed with Apple Maps. When a map is shown, the App receives map data for the area shown from Apple.</li>
-        <li>A relay program set up by us (running on Google Apps Script) deletes from the server, every day, the messages and locations of connections that have ended and invite codes that have expired.</li>
-        <li>After you send a message, to notify the other person's Android device of the new message, the App tells the relay the message identifier, the connection identifier and your sign-in token. The relay checks them against the server and then asks Firebase Cloud Messaging to send a notification to the other person's device. Message text and location are not sent to the relay. The notification carries only the sender's display name and the connection identifier. In this version, iPhones do not receive push notifications.</li>
+        <li>The App's server functions (Firebase Cloud Functions, set up by us) send new-message notifications to the other person, count totals, and run a daily automatic clean-up (deleting the messages and locations of connections that have ended, and invite codes that have expired). A relay program set up by us (running on Google Apps Script) also does this clean-up.</li>
+        <li>When you send a message, the server functions ask Firebase Cloud Messaging to notify the other person's Android device of the new message. The notification carries only its type, the sender's display name and the connection identifier, not the message text or a location. If the other person uses Pro on the Android version, we also notify them when updates to your sharing have stopped arriving (carrying only the notification type, your display name and the connection identifier). This version of the App also sends the message identifier, the connection identifier and your sign-in token to the relay program. The relay does not currently use them for notifications, and does not store them. Message text and location are not sent to the relay. In this version, iPhones do not receive push notifications.</li>
         <li>"Sign in with Apple" and "Sign in with Google" are optional (you can also use an email address and password). Apple or Google verifies who you are and passes your email address and an identifier to the authentication service (Firebase Authentication). The App does not ask Apple for your name. The authentication service may keep the name and profile picture URL that Google passes, as part of the sign-in record, but the App does not use them on screen or for other people.</li>
         <li>Except for the providers above, we do not provide or sell your information to third parties. If we receive a legal request for disclosure, we respond in accordance with the law.</li>
         <li>The App includes the Firebase and Apple components described above, and Google's component for "Sign in with Google" (Google Sign-In). These components may communicate with Google or Apple as needed for their own operation. We have not been able to verify what they send.</li>
@@ -133,6 +133,7 @@
         <li>Messages: kept until you delete them. You can delete messages you sent at any time, and they disappear from the other person's screen too. When a connection ends, neither of you can read the messages any more, and the messages of that connection are deleted from the server by the daily automatic clean-up.</li>
         <li>Invite codes: valid for 10 minutes. A used code is deleted when the person who created it approves, declines or ends the connection. Other codes are deleted when the creator cancels them, the next time the creator opens the App, or by the daily automatic clean-up.</li>
         <li>Routes (on your iPhone): you can keep them for 7 days, 30 days (default), 90 days or forever, and delete them by day or all at once. Signing out deletes the routes saved on this iPhone. Files you export as GPX stay wherever you saved them and cannot be deleted from the App.</li>
+        <li>Counts (section 1): kept with no set end date. They contain nothing that shows whose they are.</li>
         <li>Deleting your account: in the App, "Settings" &gt; "Delete account" (an Apple or Google account confirms who you are through that sign-in method; for an Apple account, the App's Sign in with Apple access is also revoked) deletes your profile, your sign-in account, your location, the messages you sent and your block list, ends your connections, and removes your display name from them (the other person sees "Deleted user"). The routes on this iPhone are also deleted.</li>
         <li>Information that may remain: if your iPhone was offline or the App was not opened, messages you sent in a connection that has ended may stay on the server, unreadable by anyone, until the daily automatic clean-up.</li>
       </ul>
@@ -149,11 +150,12 @@
 
       <h2>7. Changes to this policy</h2>
       <p>If we change this policy, we will tell you on this page and in the App.</p>
+      <p>Main changes on December 23, 2026: we added that our server counts and records totals such as sign-ups and connections, and changed the sentence that said we do not collect information for usage analytics to match (sections 1, 2 and 4). We also updated the description of notifications to the other person and the daily clean-up to match how they work now (section 2).</p>
 
       <h2>8. Contact</h2>
       <p>佐藤 雄一 (Yuichi Sato): <a href="mailto:yutti0726@gmail.com">yutti0726@gmail.com</a></p>
 
-      <p class="gear-note">Effective date: October 29, 2026<br>Last updated: October 31, 2026</p>
+      <p class="gear-note">Effective date: October 29, 2026<br>Last updated: December 23, 2026</p>
 
     </div>
   </div>
