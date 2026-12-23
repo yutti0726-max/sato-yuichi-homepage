@@ -16,10 +16,11 @@
     return !!f && own(f.url);
   }
   var c = navigator.connection || {};
-  if (/[?&]intro=0(&|$)/.test(q) || !root.animate || !window.matchMedia) return;
-  // 「動きを減らす」の設定の人、HP の中の移動、# つきの URL、通信を節約している人には流さない
+  if (/[?&]intro=0(&|$)/.test(q) || !root.animate) return;
+  // HP の中の移動、# つきの URL、通信を節約している人には流さない
+  // 「動きを減らす」の設定の人にも流す(2026-12-23 本人の決定。スキップのボタンは出す)
   // (3g は、速いスマホの回線でもそう判定されることがあるので外さない。遅いときは quick() でつなぐ)
-  if (!force && (matchMedia('(prefers-reduced-motion: reduce)').matches || inside() || location.hash || c.saveData || /2g/.test(c.effectiveType || ''))) return;
+  if (!force && (inside() || location.hash || c.saveData || /2g/.test(c.effectiveType || ''))) return;
 
   var me = d.currentScript ? d.currentScript.src : '/assets/intro/intro.js';
   var base = me.replace(/[^\/]*$/, '');
