@@ -25,6 +25,7 @@
   var css = d.createElement('style');
   css.textContent =
     '.intro-on .hero-logo,.intro-on .hero-eyebrow,.intro-on .hero h1,.intro-on .hero-cta,.intro-on .hero-lead,.intro-on .mascot-hero{animation:none!important;opacity:0!important;transform:none!important}' +
+    '.intro-fly .hero-logo{visibility:hidden!important}' +   // 動くロゴと二重に見せない
     '.hero-logo.intro-landed{animation:none!important;opacity:1!important}' +
     '#signIntro{position:fixed;inset:0;z-index:2147483000;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent}' +
     '#signIntro .intro-bg{position:absolute;inset:0;background:#0b1630}' +
@@ -50,6 +51,7 @@
   function later(f, ms) { timers.push(setTimeout(f, ms)); }
   function clean() {
     timers.forEach(clearTimeout); timers = [];
+    root.classList.remove('intro-on', 'intro-fly');   // どこから終わっても、必ずページとロゴを見せる
     ['wheel', 'touchmove', 'keydown'].forEach(function (n) { removeEventListener(n, onUser); });
     removeEventListener('pagehide', gone); removeEventListener('resize', turned);
     if (box.parentNode) box.parentNode.removeChild(box);
@@ -59,8 +61,7 @@
   function leave() {
     if (state === 'leave' || state === 'done') return;
     state = 'leave'; timers.forEach(clearTimeout); timers = [];   // 着地の途中で押されたとき、残りの手順を動かさない
-    root.classList.remove('intro-on'); box.style.pointerEvents = 'none'; v.pause();
-    var t = d.querySelector('.hero-logo'); if (t) t.style.visibility = '';
+    root.classList.remove('intro-on', 'intro-fly'); box.style.pointerEvents = 'none'; v.pause();
     var a = box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, easing: 'ease-out', fill: 'forwards' });
     a.onfinish = clean; setTimeout(clean, 600);
   }
@@ -69,45 +70,67 @@
     if (e.type === 'keydown' && (/^(Shift|Control|Alt|Meta)$/.test(e.key) || (e.key === 'Tab' && d.activeElement !== btn))) return;
     leave();
   }
+  function m(x, y, z) { return 'translate(' + x + 'px,' + y + 'px) scale(' + z + ')'; }
+  // 動画の最後のコマと同じ位置・大きさに、ロゴの画像を置く
+  function place() {
+    var r = box.getBoundingClientRect(), k = Math.max(r.width / V.w, r.height / V.h) * V.unit / 100;
+    var x = r.width / 2 + (LOGO.x - LOGO.cx) * k, y = r.height / 2 + (LOGO.y - LOGO.cy) * k;
+    logo.style.transform = m(x, y, k); logo.style.opacity = 1; return { r: r, k: k, x: x, y: y };
+  }
   // 白い画面のロゴを、ページのロゴへ重ねる
   function land() {
     if (state !== 'play') return;
     var t = d.querySelector('.hero-logo');
     if (!t || scrollY > 4 || !logo.complete || !logo.naturalWidth) { leave(); return; }
     state = 'land'; btn.style.display = 'none';
-    var r = box.getBoundingClientRect(), k = Math.max(r.width / V.w, r.height / V.h) * V.unit / 100;
-    var x0 = r.width / 2 + (LOGO.x - LOGO.cx) * k, y0 = r.height / 2 + (LOGO.y - LOGO.cy) * k;
+    var g = place(), r = g.r, k = g.k, x0 = g.x, y0 = g.y;
     var R = t.getBoundingClientRect(), i = R.width / ICON.size, s = (ICON.bw / LOGO.bw + ICON.bh / LOGO.bh) / 2 * i;
     var x1 = R.left - r.left + (ICON.bx + ICON.bw / 2) * i - (LOGO.bx + LOGO.bw / 2 - LOGO.x) * s;
     var y1 = R.top - r.top + (ICON.by + ICON.bh / 2) * i - (LOGO.by + LOGO.bh / 2 - LOGO.y) * s;
-    function m(x, y, z) { return 'translate(' + x + 'px,' + y + 'px) scale(' + z + ')'; }
-    logo.style.transform = m(x0, y0, k); logo.style.opacity = 1; bg.style.background = '#fafaf8';
+    bg.style.background = '#fafaf8';
     requestAnimationFrame(function () {
+      if (state !== 'land') return;   // 別のタブにいる間に片付けが済んだら、戻っても何もしない
       v.style.display = 'none';
       bg.animate([{ opacity: 1 }, { opacity: 0 }], { delay: 430, duration: 420, easing: 'ease-out', fill: 'forwards' });
-      later(function () { t.classList.add('intro-landed'); root.classList.remove('intro-on'); t.style.visibility = 'hidden'; }, 520);
+      later(function () { if (state !== 'land') return; t.classList.add('intro-landed'); root.classList.add('intro-fly'); root.classList.remove('intro-on'); }, 520);
       logo.animate([{ transform: m(x0, y0, k) }, { transform: m(x1, y1, s) }], { duration: 850, easing: 'cubic-bezier(.6,0,.2,1)', fill: 'forwards' }).onfinish = function () {
-        t.style.visibility = ''; box.style.pointerEvents = 'none';
+        if (state !== 'land') return;
+        timers.forEach(clearTimeout); timers = [];   // 処理が止まって順番が前後しても、ここから後に隠さない
+        t.classList.add('intro-landed'); root.classList.remove('intro-on', 'intro-fly'); box.style.pointerEvents = 'none';
         logo.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, fill: 'forwards' }).onfinish = function () { state = 'done'; clean(); };
       };
     });
-    setTimeout(function () { if (state !== 'done') { t.style.visibility = ''; root.classList.remove('intro-on'); state = 'done'; clean(); } }, 2500);
+    setTimeout(function () { if (state !== 'done') { state = 'done'; clean(); } }, 2500);
+  }
+  // 動画が始まらないとき: 紺から白へ変えながらロゴを出し、そのままページのロゴへ重ねる
+  function quick() {
+    if (state !== 'wait') return;
+    if (!d.querySelector('.hero-logo') || !logo.complete || !logo.naturalWidth) { leave(); return; }
+    timers.forEach(clearTimeout); timers = [];
+    state = 'play'; v.pause(); v.style.display = 'none'; btn.style.display = 'none'; place();
+    bg.animate([{ backgroundColor: '#0b1630' }, { backgroundColor: '#fafaf8' }], { duration: 320, easing: 'ease-out', fill: 'forwards' });
+    logo.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 320, easing: 'ease-in' });
+    later(land, 340);
   }
   function start() {
     if (state !== 'wait') return;
     mark();
-    later(function () { if (state === 'wait') leave(); }, 2000);   // 2秒で始まらなければ、ページを出す
-    later(function () { if (state !== 'land') leave(); }, 7000);
-    var p = v.play(); if (p && p.catch) p.catch(function () { if (state === 'wait') leave(); });
+    // 2秒で始まらなければ、ページを出す。ページの組み立てで時計が止まっていたときは、1秒だけ余分に待つ
+    var t0 = performance.now();
+    later(function () { if (performance.now() - t0 > 2500) later(quick, 1000); else quick(); }, 2000);
+    var p = v.play(); if (p && p.catch) p.catch(function () { quick(); });
   }
-  v.addEventListener('playing', function () { if (state === 'wait') state = 'play'; });
+  v.addEventListener('playing', function () {
+    if (state !== 'wait') return;
+    state = 'play'; later(function () { if (state === 'play') leave(); }, 6500);   // 始まってから長すぎるときの見張り
+  });
   v.addEventListener('ended', land);
-  v.addEventListener('error', leave);
-  v.addEventListener('waiting', function () { var at = v.currentTime; later(function () { if (state === 'play' && v.currentTime === at) leave(); }, 900); });
+  v.addEventListener('error', function () { if (state === 'wait') quick(); else if (state === 'play' && v.style.display !== 'none') leave(); });
+  v.addEventListener('waiting', function () { var at = v.currentTime; later(function () { if (state === 'play' && v.style.display !== 'none' && v.currentTime === at) leave(); }, 900); });
   box.addEventListener('click', leave);
   ['wheel', 'touchmove', 'keydown'].forEach(function (n) { addEventListener(n, onUser, { passive: true }); });
-  function turned() { if (state === 'play' && (innerHeight > innerWidth) !== tall) leave(); }
-  function gone() { if (state !== 'done') { state = 'done'; root.classList.remove('intro-on'); var t = d.querySelector('.hero-logo'); if (t) t.style.visibility = ''; clean(); } }   // 別のページへ移るとき
+  function turned() { if ((state === 'play' || state === 'wait') && (innerHeight > innerWidth) !== tall) leave(); }
+  function gone() { if (state !== 'done') { state = 'done'; clean(); } }   // 別のページへ移るとき
   addEventListener('resize', turned); addEventListener('pagehide', gone);
   if (d.visibilityState === 'hidden') d.addEventListener('visibilitychange', function f() { if (d.visibilityState !== 'hidden') { d.removeEventListener('visibilitychange', f); start(); } });
   else start();
