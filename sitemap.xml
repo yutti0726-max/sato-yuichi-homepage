@@ -2523,7 +2523,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/links/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/links/"/>
@@ -2533,7 +2533,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/en/links/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/links/"/>
@@ -2543,7 +2543,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/zh/links/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/links/"/>
@@ -2591,7 +2591,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/en/line-stickers/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/line-stickers/"/>
@@ -2601,7 +2601,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/line-stickers/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/line-stickers/"/>
@@ -2611,7 +2611,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/zh/line-stickers/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/line-stickers/"/>
@@ -3868,5 +3868,35 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/garmin/pyrope/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/garmin/pyrope/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/garmin/pyrope/"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/en/line-stickers/animated-thanks/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/line-stickers/animated-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/line-stickers/animated-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/line-stickers/animated-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/line-stickers/animated-thanks/"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/line-stickers/animated-thanks/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/line-stickers/animated-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/line-stickers/animated-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/line-stickers/animated-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/line-stickers/animated-thanks/"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/zh/line-stickers/animated-thanks/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/line-stickers/animated-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/line-stickers/animated-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/line-stickers/animated-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/line-stickers/animated-thanks/"/>
   </url>
 </urlset>

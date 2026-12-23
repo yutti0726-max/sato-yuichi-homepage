@@ -179,6 +179,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const LINE_STICKER_NAMES = {
     '37485840': 'Sai & Jino Everyday Stickers (static)',
     '37652018': 'Sai & Jino Kind Reactions (animated)',
+    '39001041': 'Sai & Jino Thank You (animated)',
     '38273790': 'Zatsumaru Sassy Moves (animated)',
     '38338981': 'Zatsumaru Sassy Replies (static)'
   };
