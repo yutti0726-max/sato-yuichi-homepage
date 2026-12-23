@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/profile/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/profile/"/>
@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/en/profile/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/profile/"/>
@@ -113,7 +113,7 @@
   </url>
   <url>
     <loc>https://yuichi-sato.com/zh/profile/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/profile/"/>
@@ -3898,5 +3898,35 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/line-stickers/animated-thanks/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/line-stickers/animated-thanks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/line-stickers/animated-thanks/"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/books/trick-art-coloring/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/books/trick-art-coloring/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/books/trick-art-coloring/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/books/trick-art-coloring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/books/trick-art-coloring/"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/en/books/trick-art-coloring/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/books/trick-art-coloring/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/books/trick-art-coloring/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/books/trick-art-coloring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/books/trick-art-coloring/"/>
+  </url>
+  <url>
+    <loc>https://yuichi-sato.com/zh/books/trick-art-coloring/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yuichi-sato.com/books/trick-art-coloring/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuichi-sato.com/en/books/trick-art-coloring/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/books/trick-art-coloring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/books/trick-art-coloring/"/>
   </url>
 </urlset>
