@@ -1,0 +1,114 @@
+/* トップページのオープニング動画。最初に開いた1回だけ流し、最後にロゴを .hero-logo の位置へ重ねる。
+   <body> の直後で読み込む。流さない場合や途中で失敗した場合は、いつもどおりページを出す。
+   確かめるとき: URL に ?intro=1 を付けると、設定にかかわらず何度でも流れ、?intro=0 で流れない。 */
+(function () {
+  'use strict';
+  var KEY = 'signIntroSeen', d = document, root = d.documentElement, q = location.search;
+  var force = /[?&]intro=1(&|$)/.test(q);
+  function seen() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return true; } }
+  function mark() { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+  var c = navigator.connection || {};
+  if (/[?&]intro=0(&|$)/.test(q) || !root.animate || !window.matchMedia) return;
+  // 「動きを減らす」の設定の人、2回目以降、# つきの URL、通信を節約している人には流さない
+  if (!force && (matchMedia('(prefers-reduced-motion: reduce)').matches || seen() || location.hash || c.saveData || /2g|3g/.test(c.effectiveType || ''))) return;
+
+  var me = d.currentScript ? d.currentScript.src : '/assets/intro/intro.js';
+  var base = me.replace(/[^\/]*$/, '');
+  var tall = innerHeight > innerWidth;
+  // unit: 動画の中でロゴの 100px にあたる大きさ
+  var V = tall ? { n: 'sign-opening-tall', w: 1080, h: 1920, unit: 112.968 } : { n: 'sign-opening-wide', w: 1920, h: 1080, unit: 132.096 };
+  var LOGO = { x: 20, y: 10, w: 580, h: 526, cx: 310, cy: 275, bx: 28, by: 17, bw: 565, bh: 512 };  // 切り出し・動画の中心・外形
+  var ICON = { size: 512, bx: 50, by: 88, bw: 401, bh: 361 };                                       // logo-icon.png の中の外形
+  var lang = (root.lang || 'ja').slice(0, 2);
+  var label = { ja: 'スキップ', en: 'Skip', zh: '跳过' }[lang] || 'Skip';
+
+  var css = d.createElement('style');
+  css.textContent =
+    '.intro-on .hero-logo,.intro-on .hero-eyebrow,.intro-on .hero h1,.intro-on .hero-cta,.intro-on .hero-lead,.intro-on .mascot-hero{animation:none!important;opacity:0!important;transform:none!important}' +
+    '.hero-logo.intro-landed{animation:none!important;opacity:1!important}' +
+    '#signIntro{position:fixed;inset:0;z-index:2147483000;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent}' +
+    '#signIntro .intro-bg{position:absolute;inset:0;background:#0b1630}' +
+    '#signIntro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}' +
+    '#signIntro img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;opacity:0;will-change:transform}' +
+    '#signIntro button{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));min-width:88px;min-height:44px;padding:0 18px;border:1px solid rgba(255,255,255,.55);border-radius:22px;background:rgba(8,16,36,.55);color:#fff;font:600 14px/1 inherit;font-family:inherit;cursor:pointer}' +
+    '#signIntro button:focus-visible{outline:3px solid #fda948;outline-offset:2px}';
+  d.head.appendChild(css);
+  root.classList.add('intro-on');
+
+  var box = d.createElement('div'); box.id = 'signIntro';
+  var bg = d.createElement('div'); bg.className = 'intro-bg';
+  var v = d.createElement('video');
+  v.muted = true; v.defaultMuted = true; v.playsInline = true; v.preload = 'auto'; v.tabIndex = -1;
+  v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.disableRemotePlayback = true;
+  v.poster = base + V.n + '-poster.jpg'; v.src = base + V.n + '.mp4';
+  var logo = d.createElement('img'); logo.alt = ''; logo.src = base + 'sign-logo.webp'; logo.width = LOGO.w; logo.height = LOGO.h;
+  var btn = d.createElement('button'); btn.type = 'button'; btn.textContent = label;
+  box.appendChild(bg); box.appendChild(v); box.appendChild(logo); box.appendChild(btn);
+  d.body.appendChild(box);
+
+  var state = 'wait', timers = [];
+  function later(f, ms) { timers.push(setTimeout(f, ms)); }
+  function clean() {
+    timers.forEach(clearTimeout); timers = [];
+    ['wheel', 'touchmove', 'keydown'].forEach(function (n) { removeEventListener(n, onUser); });
+    removeEventListener('pagehide', gone); removeEventListener('resize', turned);
+    if (box.parentNode) box.parentNode.removeChild(box);
+    v.removeAttribute('src'); v.load();
+  }
+  // 途中でやめる(押された・遅い・再生できない)
+  function leave() {
+    if (state === 'leave' || state === 'done') return;
+    state = 'leave'; timers.forEach(clearTimeout); timers = [];   // 着地の途中で押されたとき、残りの手順を動かさない
+    root.classList.remove('intro-on'); box.style.pointerEvents = 'none'; v.pause();
+    var t = d.querySelector('.hero-logo'); if (t) t.style.visibility = '';
+    var a = box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, easing: 'ease-out', fill: 'forwards' });
+    a.onfinish = clean; setTimeout(clean, 600);
+  }
+  function onUser(e) {
+    // Tab は、スキップのボタンに止まる。その次の Tab では、ページを出してから進む
+    if (e.type === 'keydown' && (/^(Shift|Control|Alt|Meta)$/.test(e.key) || (e.key === 'Tab' && d.activeElement !== btn))) return;
+    leave();
+  }
+  // 白い画面のロゴを、ページのロゴへ重ねる
+  function land() {
+    if (state !== 'play') return;
+    var t = d.querySelector('.hero-logo');
+    if (!t || scrollY > 4 || !logo.complete || !logo.naturalWidth) { leave(); return; }
+    state = 'land'; btn.style.display = 'none';
+    var r = box.getBoundingClientRect(), k = Math.max(r.width / V.w, r.height / V.h) * V.unit / 100;
+    var x0 = r.width / 2 + (LOGO.x - LOGO.cx) * k, y0 = r.height / 2 + (LOGO.y - LOGO.cy) * k;
+    var R = t.getBoundingClientRect(), i = R.width / ICON.size, s = (ICON.bw / LOGO.bw + ICON.bh / LOGO.bh) / 2 * i;
+    var x1 = R.left - r.left + (ICON.bx + ICON.bw / 2) * i - (LOGO.bx + LOGO.bw / 2 - LOGO.x) * s;
+    var y1 = R.top - r.top + (ICON.by + ICON.bh / 2) * i - (LOGO.by + LOGO.bh / 2 - LOGO.y) * s;
+    function m(x, y, z) { return 'translate(' + x + 'px,' + y + 'px) scale(' + z + ')'; }
+    logo.style.transform = m(x0, y0, k); logo.style.opacity = 1; bg.style.background = '#fafaf8';
+    requestAnimationFrame(function () {
+      v.style.display = 'none';
+      bg.animate([{ opacity: 1 }, { opacity: 0 }], { delay: 430, duration: 420, easing: 'ease-out', fill: 'forwards' });
+      later(function () { t.classList.add('intro-landed'); root.classList.remove('intro-on'); t.style.visibility = 'hidden'; }, 520);
+      logo.animate([{ transform: m(x0, y0, k) }, { transform: m(x1, y1, s) }], { duration: 850, easing: 'cubic-bezier(.6,0,.2,1)', fill: 'forwards' }).onfinish = function () {
+        t.style.visibility = ''; box.style.pointerEvents = 'none';
+        logo.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, fill: 'forwards' }).onfinish = function () { state = 'done'; clean(); };
+      };
+    });
+    setTimeout(function () { if (state !== 'done') { t.style.visibility = ''; root.classList.remove('intro-on'); state = 'done'; clean(); } }, 2500);
+  }
+  function start() {
+    if (state !== 'wait') return;
+    mark();
+    later(function () { if (state === 'wait') leave(); }, 2000);   // 2秒で始まらなければ、ページを出す
+    later(function () { if (state !== 'land') leave(); }, 7000);
+    var p = v.play(); if (p && p.catch) p.catch(function () { if (state === 'wait') leave(); });
+  }
+  v.addEventListener('playing', function () { if (state === 'wait') state = 'play'; });
+  v.addEventListener('ended', land);
+  v.addEventListener('error', leave);
+  v.addEventListener('waiting', function () { var at = v.currentTime; later(function () { if (state === 'play' && v.currentTime === at) leave(); }, 900); });
+  box.addEventListener('click', leave);
+  ['wheel', 'touchmove', 'keydown'].forEach(function (n) { addEventListener(n, onUser, { passive: true }); });
+  function turned() { if (state === 'play' && (innerHeight > innerWidth) !== tall) leave(); }
+  function gone() { if (state !== 'done') { state = 'done'; root.classList.remove('intro-on'); var t = d.querySelector('.hero-logo'); if (t) t.style.visibility = ''; clean(); } }   // 別のページへ移るとき
+  addEventListener('resize', turned); addEventListener('pagehide', gone);
+  if (d.visibilityState === 'hidden') d.addEventListener('visibilitychange', function f() { if (d.visibilityState !== 'hidden') { d.removeEventListener('visibilitychange', f); start(); } });
+  else start();
+})();
