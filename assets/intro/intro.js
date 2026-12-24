@@ -1,4 +1,4 @@
-/* トップページのオープニング動画。HP を開くたびに流し、最後にロゴを .hero-logo の位置へ重ねる。
+/* トップページのオープニング動画。スキップのボタンは右上(画面下に出る広告と重ならないように)。HP を開くたびに流し、最後にロゴを .hero-logo の位置へ重ねる。
    <body> の直後で読み込む。流さない場合や途中で失敗した場合は、いつもどおりページを出す。
    確かめるとき: URL に ?intro=1 を付けると、設定にかかわらず何度でも流れ、?intro=0 で流れない。 */
 (function () {
@@ -41,12 +41,14 @@
     '#signIntro .intro-bg{position:absolute;inset:0;background:#0b1630}' +
     '#signIntro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}' +
     '#signIntro img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;opacity:0;will-change:transform}' +
-    '#signIntro button{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));min-width:88px;min-height:44px;padding:0 18px;border:1px solid rgba(255,255,255,.55);border-radius:22px;background:rgba(8,16,36,.55);color:#fff;font:600 14px/1 inherit;font-family:inherit;cursor:pointer}' +
+    '#signIntro button{position:absolute;right:max(16px,env(safe-area-inset-right));top:calc(16px + env(safe-area-inset-top));min-width:88px;min-height:44px;padding:0 18px;border:1px solid rgba(255,255,255,.55);border-radius:22px;background:rgba(8,16,36,.55);color:#fff;font:600 14px/1 inherit;font-family:inherit;cursor:pointer}' +
     '#signIntro button:focus-visible{outline:3px solid #fda948;outline-offset:2px}';
   d.head.appendChild(css);
   root.classList.add('intro-on');
 
   var box = d.createElement('div'); box.id = 'signIntro';
+  // 読み上げ: 動画そのものは飾りなので隠し、ひとまとまりとして名前だけ付ける(ページの本文は、後ろにそのまま読める)
+  box.setAttribute('role', 'group'); box.setAttribute('aria-label', { ja: 'オープニング動画', en: 'Opening video', zh: '开场动画' }[lang] || 'Opening video');
   var bg = d.createElement('div'); bg.className = 'intro-bg';
   var v = d.createElement('video');
   v.muted = true; v.defaultMuted = true; v.playsInline = true; v.preload = 'auto'; v.tabIndex = -1;
