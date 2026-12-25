@@ -3929,4 +3929,10 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://yuichi-sato.com/zh/books/trick-art-coloring/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yuichi-sato.com/books/trick-art-coloring/"/>
   </url>
+  <url>
+    <loc>https://yuichi-sato.com/apps/tenbinhoshi/privacy/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
