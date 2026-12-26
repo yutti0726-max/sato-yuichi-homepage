@@ -61,6 +61,7 @@ GA4(測定ID G-KVFRTBGBBQ)は追加設定なしでUTMを読み取るので、「
 | Xのプロフィールのウェブサイト欄をリンク集にする場合 | `https://yuichi-sato.com/links/?utm_source=x&utm_medium=social&utm_campaign=profile` |
 | Xの投稿からリンク集へ送る(10/22の例) | `https://yuichi-sato.com/links/?utm_source=x&utm_medium=social&utm_campaign=sns_hub_202610&utm_content=20261022` |
 | Xの告知の投稿(オリジナル ウォッチフェイスの制作。2026-11。英語・中国語の投稿は `/en/garmin/custom/` へ) | `https://yuichi-sato.com/garmin/custom/?utm_source=x&utm_medium=social&utm_campaign=custom_faces` |
+| 本の宣伝動画の投稿(2027年1月から。`utm_content` は `<本の短い名前>_promo`。中国語の繁体だけ末尾に `_hant` を付ける。例は My 100 RACES) | `https://yuichi-sato.com/books/my-100-races/?utm_source=youtube&utm_medium=social&utm_campaign=book_promo_202701&utm_content=races_promo` |
 
 リンク集(`/links/`・`/en/links/`・`/zh/links/`)の中のリンクは内部リンクなので、UTMを付けない(GA4はセッションの流入元を入口のURLのUTMで記録するため、サイト内のリンクにUTMを付けると流入元が上書きされる)。
 英語・中国語の投稿から送るときは、パスを `/en/links/`・`/zh/links/` に変え、UTMは同じ規則で付ける。
