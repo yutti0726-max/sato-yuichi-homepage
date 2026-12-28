@@ -59,7 +59,7 @@
 - [Platina](https://yuichi-sato.com/garmin/platina/): platinum-tone luxury watch face — five finishes × three layouts (Dress, Moonphase, GMT)
 - [Lustre (ラストル)](https://yuichi-sato.com/garmin/lustre/): luxury analog watch face with a mother-of-pearl style dial (AI-generated dial image) — three finishes (Pearl White, Blush Pink, Mist Blue)
 - [Azurite (アズライト)](https://yuichi-sato.com/garmin/azurite/): luxury analog watch face with a deep navy sunburst dial (AI-generated dial image) — three finishes (Navy, Midnight, Steel Blue)
-- [Ebonite (エボナイト)](https://yuichi-sato.com/garmin/ebonite/): luxury analog watch face with a deep black brushed sunburst dial and gold batons (AI-generated dial image) — three finishes (Black, Bronze Black, Graphite)
+- [Ebonite (エボナイト)](https://yuichi-sato.com/garmin/ebonite/): luxury analog watch face with a deep black brushed sunburst dial and gold batons (AI-generated dial image) — four finishes (Black, Bronze Black, Graphite, Pure Black)
 - [Pyrope (パイロープ)](https://yuichi-sato.com/garmin/pyrope/): luxury analog watch face with a deep garnet-red brushed sunburst dial and rose-gold batons (AI-generated dial image) — three finishes (Garnet, Wine, Graphite Red)
 - [Peridot (ペリドット)](https://yuichi-sato.com/garmin/peridot/): luxury analog watch face with a yellow-green peridot brushed sunburst dial and champagne-gold batons (AI-generated dial image) — three finishes (Peridot, Forest, Graphite Green)
 - [Aurum Digital](https://yuichi-sato.com/garmin/aurum-digital/): luxury digital watch face with large raised gold numerals on an engraved gold dial (AI-generated dial image) — five metal colors (Gold, Rose Gold, Silver, Dark Steel, Matte) and four selectable data fields
