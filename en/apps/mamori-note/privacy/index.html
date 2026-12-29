@@ -264,7 +264,11 @@
         <li>Subscriptions are cancelled through each store, following that store's own process.</li>
         <li>The App handles the Google Play purchase token (information that identifies a purchase) in your device's memory and does not save it on the device or in the cloud.</li>
         <li>Purchases on the App Store (iPhone and iPad) are verified on your device using Apple's StoreKit. The App does not receive payment details such as card numbers from Apple.</li>
-        <li>Devices linked with the same recovery key share Pro: buy it on any one of them, and you can use Pro on the others too. To make this work, a small record for confirming Pro is placed in the "まもりノート" folder in your own cloud (Google Drive or iCloud). The record is named with a digest made from the purchase's identifier, and its contents (such as the store and the product) are encrypted with the key that encrypts your data. For a yearly subscription, the record has an expiry (14 days). A device that has checked the purchase again replaces the record, and an expired record is not used. The App does not send any of this information to us (we do not run any server).</li>
+        <li>On Android and Windows, devices connected to the same Google Drive sync with the same recovery key share Pro: buy it on any one of them, and you can use Pro on the others too. Pro bought on an iPhone or iPad can also be used on Android and Windows if that iPhone or iPad is connected to the same Google Drive sync.</li>
+        <li>On iPhone and iPad, you cannot use Pro bought in other stores (Google Play or the Microsoft Store), and Pro is not shared from other devices connected by sync. Pro becomes available by buying it in the App or by restoring your purchase, including one made on another iPhone or iPad with the same Apple Account.</li>
+        <li>Pro is not shared through iCloud sync, or between devices that sync to different destinations. Separately from this, a purchase made with the same store account can be used by restoring it from that store.</li>
+        <li>When you use sync, a device that has confirmed the purchase with the store (the device you bought Pro on, or one where you restored the purchase) places a small record for confirming Pro in your own cloud (the "まもりノート" folder in Google Drive, or the App's storage in iCloud). The record is also placed with iCloud sync, where Pro is not shared. The record is named with a digest made from the purchase's identifier (for the Microsoft Store, from a random value the App creates on each device). Its contents (such as the store and the product, the time the purchase was confirmed, and the identifier of the device that placed the record) are encrypted with the key that encrypts your data. For a yearly subscription, the record has an expiry (up to 14 days after the purchase was confirmed), and an expired record is not used. A device that has confirmed the purchase again replaces the record. The App does not send any of this information to us (we do not run any server).</li>
+        <li>Shared Pro stops working if the record cannot be confirmed for 30 days. For a yearly subscription, it stops sooner, when the record expires (up to 14 days). To keep using it, open and sync the devices that use shared Pro from time to time; for a yearly subscription, also open and sync the device that confirmed the purchase at least once a week. If the record is removed, for example after a refund, shared Pro stops working without waiting for these periods.</li>
       </ul>
 
       <h2>11. Export, printing and handover</h2>
@@ -317,7 +321,7 @@
       <a href="mailto:yutti0726@gmail.com">yutti0726@gmail.com</a></p>
       <p>Information you send us by email is used only to reply to you.</p>
 
-      <p class="gear-note">Effective date: November 2, 2026<br>Last updated: December 22, 2026</p>
+      <p class="gear-note">Effective date: November 2, 2026<br>Last updated: December 30, 2026</p>
 
     </div>
   </div>
