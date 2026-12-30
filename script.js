@@ -125,6 +125,9 @@ document.addEventListener('DOMContentLoaded', () => {
      お問い合わせフォーム(Google フォーム)への遷移を記録する。全ページで共通の script.js なので、ページ側の
      変更は不要。
      --------------------------------------------------------------- */
+  const APP_STORE_NAMES = {
+    '6829206408': 'いまどこシェア'
+  };
   const APP_NAMES = {
     'com.satoyuichi.mediatoolbox': 'MediaToolbox',
     'com.snaptools.pdfkit': 'PDF Toolkit',
@@ -235,6 +238,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (host.endsWith('play.google.com')) {
       const id = u.searchParams.get('id') || '';
       return { event: 'play_store_click', params: { app_id: id, app_name: APP_NAMES[id] || id } };
+    }
+    if (host === 'apps.apple.com') {
+      const id = (path.match(/\/id(\d+)/) || [])[1] || '';
+      return { event: 'app_store_click', params: { app_id: id, app_name: APP_STORE_NAMES[id] || id } };
     }
     if (host === 'apps.microsoft.com') {
       const id = ((path.match(/\/detail\/([0-9A-Za-z]{12})/) || [])[1] || '').toLowerCase();
