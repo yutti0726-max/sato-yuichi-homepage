@@ -69,11 +69,14 @@ GA4(測定ID G-KVFRTBGBBQ)は追加設定なしでUTMを読み取るので、「
 ストア(apps.garmin.com)へのリンクにはUTMを付けても集計できない(GA4が入っていない)ので、
 SNSにはなるべくHPの製品ページを載せ、HPからストアへ送る。
 
+App Store(apps.apple.com)へのリンクにも UTM は使わない(Apple のページはこのサイトの GA4 では集計できないため)。
+
 ## ストアの掲載からHPへ送るURL(2026-10-23 追加。T-049)
 
 | 使う場所 | URL |
 |---|---|
 | Google Play の各アプリの「ウェブサイト」欄(Play Console のストアの設定 → 連絡先の詳細。アプリごとに設定できる) | `https://yuichi-sato.com/apps/<アプリ>/?utm_source=google_play&utm_medium=store&utm_campaign=developer_site&utm_content=<アプリ>` |
+| App Store の掲載の URL(サポート URL・マーケティング URL)と説明文 | `https://yuichi-sato.com/apps/<アプリ>/`(UTMは付けない) |
 | Google Play・Garmin のストアの説明文の末尾 | `https://yuichi-sato.com/apps/<アプリ>/` または `https://yuichi-sato.com/garmin/<製品>/`(UTMは付けない) |
 
 - `<アプリ>` は `/apps/` の下のフォルダ名(`pdftoolkit`、`mediatoolbox`、`readshot`、`seniorpedometer` など)、`<製品>` は `/garmin/` の下のフォルダ名。

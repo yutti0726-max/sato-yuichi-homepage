@@ -105,14 +105,14 @@
       </ul>
 
       <h2>4. Information stored in your cloud, and encryption (Pro)</h2>
-      <p>When you use sync and backup (Pro), the App creates a "まもりノート" folder in your own Google Drive or iCloud and stores your data there. Each device uses one of the two, either Google Drive or iCloud.</p>
+      <p>When you use sync and backup (Pro), the App stores your data in your own Google Drive or iCloud. In Google Drive it creates a "まもりノート" folder; in iCloud it uses the App's own storage, which does not appear in the Files app. Each device uses one of the two, either Google Drive or iCloud.</p>
       <ul>
-        <li><strong>Encryption</strong>: Notes, photos and other data placed in the folder are encrypted on your device before they are sent. The App is designed so that neither we, Google nor Apple can read the contents.</li>
+        <li><strong>Encryption</strong>: Notes, photos and other data placed in your cloud storage are encrypted on your device before they are sent. The App is designed so that neither we, Google nor Apple can read the contents.</li>
         <li><strong>Google Drive (iPhone, iPad, Android and Windows)</strong>: Available on all four. The App uses a permission that only covers files the App itself created, so it cannot see any other files in your Drive (see section 6). The folder is visible in your Drive, and contains an explanatory file asking you not to delete the folder.</li>
         <li><strong>iCloud (iPhone and iPad only)</strong>: Used for sync and backup between iPhone and iPad. It is not available on Android or Windows. If you use the App across all four kinds of device, please choose Google Drive.</li>
         <li><strong>Backup generations</strong>: Separately from sync, the App stores an encrypted snapshot of your data once a day and keeps up to 17 generations (7 daily, 4 weekly and 6 monthly).</li>
         <li><strong>When data is not kept</strong>: Data in your cloud will no longer be kept if you delete the folder or its files, or if you end your Google Drive or iCloud subscription. Because we hold no copy of your data, we cannot restore it for you. The App lets you know when your cloud storage is running low.</li>
-        <li><strong>Attached files</strong>: Files attached to notes are also encrypted on the device before they are placed in the "Mamori Note" folder in your Google Drive or iCloud, like photos. Files over 32 MB are not synced and stay only on the device where they were attached (they are not included in backup generations either). Recordings attached to notes are handled in the same way (see section 8.4).</li>
+        <li><strong>Attached files</strong>: Files attached to notes are also encrypted on the device before they are placed in the "まもりノート" folder in your Google Drive or the App's storage in iCloud, like photos. Files over 32 MB are not synced and stay only on the device where they were attached (they are not included in backup generations either). Recordings attached to notes are handled in the same way (see section 8.4).</li>
       </ul>
       <p>Information handled by Google Drive and iCloud is processed under the terms and privacy policies of Google and Apple respectively.</p>
 
@@ -241,7 +241,7 @@
         <li><strong>When audio is recorded</strong>: Only from when you press the record button on the recording screen until recording stops. When the App goes to the background (on Android, iPhone and iPad: going to the Home screen, switching to another app, or turning off the screen; on Windows: minimizing the window), the App stops and saves the recording up to that point. It does not keep recording in the background.</li>
         <li><strong>Storage</strong>: Recordings are kept as files attached to notes (m4a) in the App's storage on your device, and are handled like other attached files (see section 3). For recordings on notes in locked folders, the contents, names and types are encrypted on your device.</li>
         <li><strong>Temporary files</strong>: While you record, audio is written to a temporary place on your device and deleted when you save or cancel. Even for notes in locked folders, this temporary file is not encrypted while recording. On iPhone and iPad, an unencrypted copy is also made in a temporary place while a recording plays, and deleted when playback stops or in similar cases. Any that remain if the App ends unexpectedly are deleted the next time the App starts.</li>
-        <li><strong>Sync (Pro)</strong>: If you use sync and backup, recordings are encrypted on your device, like your other notes, before they are placed in the "Mamori Note" folder in your own Google Drive or iCloud (see section 4). Recordings over 32 MB (roughly 70 minutes; shorter on some devices) are not synced and stay only on the device where they were recorded (they are not included in backup generations either).</li>
+        <li><strong>Sync (Pro)</strong>: If you use sync and backup, recordings are encrypted on your device, like your other notes, before they are placed in the "まもりノート" folder in your own Google Drive or the App's storage in iCloud (see section 4). Recordings over 32 MB (roughly 70 minutes; shorter on some devices) are not synced and stay only on the device where they were recorded (they are not included in backup generations either).</li>
         <li><strong>When recordings leave your device</strong>: Apart from sync, recordings leave your device when you export, create a handover, send notes, or open a recording in another app (see section 11), and when they are included in a backup of the device itself (see section 3).</li>
       </ul>
       <p>Recording is available on each type of device from the version of the App that supports it.</p>
@@ -267,7 +267,7 @@
         <li>On Android and Windows, devices connected to the same Google Drive sync with the same recovery key share Pro: buy it on any one of them, and you can use Pro on the others too. Pro bought on an iPhone or iPad can also be used on Android and Windows if that iPhone or iPad is connected to the same Google Drive sync.</li>
         <li>On iPhone and iPad, you cannot use Pro bought in other stores (Google Play or the Microsoft Store), and Pro is not shared from other devices connected by sync. Pro becomes available by buying it in the App or by restoring your purchase, including one made on another iPhone or iPad with the same Apple Account.</li>
         <li>Pro is not shared through iCloud sync, or between devices that sync to different destinations. Separately from this, a purchase made with the same store account can be used by restoring it from that store.</li>
-        <li>When you use sync, a device that has confirmed the purchase with the store (the device you bought Pro on, or one where you restored the purchase) places a small record for confirming Pro in your own cloud (the "まもりノート" folder in Google Drive, or the App's storage in iCloud). The record is also placed with iCloud sync, where Pro is not shared. The record is named with a digest made from the purchase's identifier (for the Microsoft Store, from a random value the App creates on each device). Its contents (such as the store and the product, the time the purchase was confirmed, and the identifier of the device that placed the record) are encrypted with the key that encrypts your data. For a yearly subscription, the record has an expiry (up to 14 days after the purchase was confirmed), and an expired record is not used. A device that has confirmed the purchase again replaces the record. The App does not send any of this information to us (we do not run any server).</li>
+        <li>When you use sync, a device that has confirmed the purchase with the store (the device you bought Pro on, or one where you restored the purchase) places a small record for confirming Pro in your own cloud (the "まもりノート" folder in Google Drive, or the App's storage in iCloud). The record is also placed with iCloud sync, where Pro is not shared. A device that uses Pro through a purchase shared by the store's family sharing does not place this record. The record is named with a digest made from the purchase's identifier (for the Microsoft Store, from a random value the App creates on each device). Its contents (such as the store and the product, the time the purchase was confirmed, and the identifier of the device that placed the record) are encrypted with the key that encrypts your data. For a yearly subscription, the record has an expiry (up to 14 days after the purchase was confirmed), and an expired record is not used. A device that has confirmed the purchase again replaces the record. The App does not send any of this information to us (we do not run any server).</li>
         <li>Shared Pro stops working if the record cannot be confirmed for 30 days. For a yearly subscription, it stops sooner, when the record expires (up to 14 days). To keep using it, open and sync the devices that use shared Pro from time to time; for a yearly subscription, also open and sync the device that confirmed the purchase at least once a week. If the record is removed, for example after a refund, shared Pro stops working without waiting for these periods.</li>
       </ul>
 
@@ -308,7 +308,7 @@
       </ul>
       <p>Please note:</p>
       <ul>
-        <li>Even after you delete a note in the App, backup generations created earlier in your cloud may still contain it. Backup generations are kept inside the "まもりノート" folder and are deleted along with the folder.</li>
+        <li>Even after you delete a note in the App, backup generations created earlier in your cloud may still contain it. Backup generations are kept inside the "まもりノート" folder in Google Drive, or the App's storage in iCloud, and are deleted when that is deleted.</li>
         <li>We cannot restore data that you have deleted from your cloud, or data lost because you ended your cloud subscription.</li>
         <li>If you lose both the printed recovery key and all of your devices, no one can open your data, even if it still exists in your cloud (see section 5.2).</li>
       </ul>
@@ -321,7 +321,7 @@
       <a href="mailto:yutti0726@gmail.com">yutti0726@gmail.com</a></p>
       <p>Information you send us by email is used only to reply to you.</p>
 
-      <p class="gear-note">Effective date: November 2, 2026<br>Last updated: December 30, 2026</p>
+      <p class="gear-note">Effective date: November 2, 2026<br>Last updated: January 1, 2027</p>
 
     </div>
   </div>
