@@ -76,7 +76,7 @@ App Store(apps.apple.com)へのリンクにも UTM は使わない(Apple のペ�
 | 使う場所 | URL |
 |---|---|
 | Google Play の各アプリの「ウェブサイト」欄(Play Console のストアの設定 → 連絡先の詳細。アプリごとに設定できる) | `https://yuichi-sato.com/apps/<アプリ>/?utm_source=google_play&utm_medium=store&utm_campaign=developer_site&utm_content=<アプリ>` |
-| App Store の掲載の URL(サポート URL・マーケティング URL)と説明文 | `https://yuichi-sato.com/apps/<アプリ>/`(UTMは付けない) |
+| App Store の掲載の URL(サポート URL・マーケティング URL)と説明文 | `https://yuichi-sato.com/apps/<アプリ>/`(UTMは付けない。掲載欄からの流入は、Play と違って分けて計測しない) |
 | Google Play・Garmin のストアの説明文の末尾 | `https://yuichi-sato.com/apps/<アプリ>/` または `https://yuichi-sato.com/garmin/<製品>/`(UTMは付けない) |
 
 - `<アプリ>` は `/apps/` の下のフォルダ名(`pdftoolkit`、`mediatoolbox`、`readshot`、`seniorpedometer` など)、`<製品>` は `/garmin/` の下のフォルダ名。
