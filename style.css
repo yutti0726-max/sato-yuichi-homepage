@@ -1851,8 +1851,8 @@ html[lang="zh-Hant"] body {
   }
 }
 
-/* メニューが7項目(LINEスタンプを追加)になったため、タブレット〜小さめのパソコンの幅では詰めて1行に収める */
-@media (min-width: 720px) and (max-width: 1099px) {
+/* メニューが7〜8項目(LINEスタンプ・映像素材を追加)になったため、タブレット〜横幅1365px までのパソコンでは詰めて1行に収める */
+@media (min-width: 720px) and (max-width: 1365px) {
   .site-header nav {
     gap: 2px;
   }
@@ -1863,13 +1863,13 @@ html[lang="zh-Hant"] body {
   }
 }
 
-@media (min-width: 720px) and (max-width: 899px) {
+@media (min-width: 720px) and (max-width: 959px) {
   .logo-text {
     display: none;
   }
 
   .site-header nav a {
-    padding: 7px 7px;
+    padding: 7px 4px;
     font-size: 0.8rem;
   }
 }
