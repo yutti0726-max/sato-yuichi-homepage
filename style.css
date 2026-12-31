@@ -702,6 +702,19 @@ a {
   transform: translateY(0) scale(0.97);
 }
 
+/* ボタンが2つ以上並ぶときは、折り返しても縦と横に間をあける(1つだけの所は変えない) */
+.play-badge:has(+ .play-badge),
+.play-badge + .play-badge {
+  margin: 0 10px 12px 0;
+}
+@media (max-width: 480px) {
+  /* 縦に並ぶ幅では右の余白を足さない(文字の折り返しが増えるため) */
+  .play-badge:has(+ .play-badge),
+  .play-badge + .play-badge {
+    margin-right: 0;
+  }
+}
+
 /* 公開準備中(クローズドテスト中)のアプリ: 押せない「近日公開」の表示。
    札には data-pending="<slug>:<store>" を付け、公開したら <a class="play-badge"> に切り替える
    (台帳 scripts/store_buttons.json・点検 scripts/check_store_buttons.py。旧の記録は docs/closed-test-buttons.md)。 */
